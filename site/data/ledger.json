@@ -188,7 +188,7 @@
     "direction": "通用工具"
   },
   "Immortal-Protocols/lastbook": {
-    "date": "2026-11-22",
+    "date": "2026-11-29",
     "direction": "通用工具"
   },
   "ItsNotRexed/Leonida": {
@@ -196,7 +196,7 @@
     "direction": "通用工具"
   },
   "DietrichGebert/ponytail": {
-    "date": "2026-11-22",
+    "date": "2026-11-29",
     "direction": "通用工具"
   },
   "havenicec/google-qr-sms-helper": {
@@ -245,6 +245,26 @@
   },
   "sarpstar/cinecode": {
     "date": "2026-11-27",
+    "direction": "通用工具"
+  },
+  "nexu-io/opengame": {
+    "date": "2026-11-29",
+    "direction": "通用工具"
+  },
+  "ZiChuanLan/freebie-radar": {
+    "date": "2026-11-29",
+    "direction": "通用工具"
+  },
+  "caru-ini/stack-diagram": {
+    "date": "2026-11-29",
+    "direction": "通用工具"
+  },
+  "Noniv/abyssal-garden": {
+    "date": "2026-11-29",
+    "direction": "通用工具"
+  },
+  "alesha-pro/llm.asm": {
+    "date": "2026-11-29",
     "direction": "通用工具"
   }
 }
