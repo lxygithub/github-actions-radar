@@ -212,11 +212,11 @@
     "direction": "通用工具"
   },
   "KKKKhazix/agent-autoloop": {
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "direction": "通用工具"
   },
   "Hut-hzf/ung220z-tool": {
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "direction": "通用工具"
   },
   "JuneYaooo/rea-video": {
@@ -224,7 +224,7 @@
     "direction": "内容创作"
   },
   "jhaizhou-ops/S2Arm": {
-    "date": "2026-11-24",
+    "date": "2026-12-01",
     "direction": "通用工具"
   },
   "EL4CTEO/fast-anything": {
@@ -265,6 +265,26 @@
   },
   "alesha-pro/llm.asm": {
     "date": "2026-11-29",
+    "direction": "通用工具"
+  },
+  "WhiteBr1ck/agy-powertools": {
+    "date": "2026-12-01",
+    "direction": "通用工具"
+  },
+  "INK-Q/agy-fast": {
+    "date": "2026-12-01",
+    "direction": "通用工具"
+  },
+  "gary23w/f-ck_data_brokers": {
+    "date": "2026-12-01",
+    "direction": "通用工具"
+  },
+  "DeadInternetStudios/100x-engineer-skill": {
+    "date": "2026-12-01",
+    "direction": "通用工具"
+  },
+  "Kianuni/Erosion-CN": {
+    "date": "2026-12-01",
     "direction": "通用工具"
   }
 }
