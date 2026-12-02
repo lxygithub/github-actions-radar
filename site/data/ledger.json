@@ -228,7 +228,7 @@
     "direction": "通用工具"
   },
   "EL4CTEO/fast-anything": {
-    "date": "2026-11-24",
+    "date": "2026-12-02",
     "direction": "通用工具"
   },
   "wquguru/cicada": {
@@ -285,6 +285,18 @@
   },
   "Kianuni/Erosion-CN": {
     "date": "2026-12-01",
+    "direction": "通用工具"
+  },
+  "sybil-solutions/inference-optimisation-skill": {
+    "date": "2026-12-02",
+    "direction": "通用工具"
+  },
+  "opensetlabs/openset-llm": {
+    "date": "2026-12-02",
+    "direction": "通用工具"
+  },
+  "pierridotite/mobile-agent-testers": {
+    "date": "2026-12-02",
     "direction": "通用工具"
   }
 }
