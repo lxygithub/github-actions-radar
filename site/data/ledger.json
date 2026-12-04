@@ -88,7 +88,7 @@
     "direction": "通用工具"
   },
   "NousResearch/hermes-agent": {
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "direction": "通用工具"
   },
   "microsoft/vscode": {
@@ -112,7 +112,7 @@
     "direction": "通用工具"
   },
   "tangerineturtle1/NX2navi": {
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "direction": "通用工具"
   },
   "vercel-labs/ui": {
@@ -305,6 +305,18 @@
   },
   "xikhar/papercraft": {
     "date": "2026-12-03",
+    "direction": "通用工具"
+  },
+  "erkamyaman/unslop-anything": {
+    "date": "2026-12-04",
+    "direction": "通用工具"
+  },
+  "qianyiai/KuroCat": {
+    "date": "2026-12-04",
+    "direction": "通用工具"
+  },
+  "baidu/Unlimited-SVG": {
+    "date": "2026-12-04",
     "direction": "通用工具"
   }
 }
