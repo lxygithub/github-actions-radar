@@ -1,0 +1,747 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T03:26:57.006Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "JenkinWoo/sheeridVerify",
+      "url": "https://github.com/JenkinWoo/sheeridVerify",
+      "reason": "合规红线：破解 / 绕过类"
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "pithings/unkernel",
+      "url": "https://github.com/pithings/unkernel",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "huami1314/GestaltX",
+      "url": "https://github.com/huami1314/GestaltX",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "simplexai-labs/linger",
+      "url": "https://github.com/simplexai-labs/linger",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "gelenmedya/rustyfiles",
+      "url": "https://github.com/gelenmedya/rustyfiles",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "iamajmeena/neonclipping",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "krisgfx9/Wireless-Device-Battery-Monitor",
+      "url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "RMvdesi/obsidian-prism",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "HolyArrs/HolyArrs",
+      "url": "https://github.com/HolyArrs/HolyArrs",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "apex-compute/ANR",
+      "url": "https://github.com/apex-compute/ANR",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "flutter/flutter",
+      "url": "https://github.com/flutter/flutter",
+      "reason": "分数 44 未达 60 线"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "XinaTian/MROffice",
+      "url": "https://github.com/XinaTian/MROffice",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "reason": "分数 37 未达 60 线"
+    },
+    {
+      "name": "imxieyi/Kernarium",
+      "url": "https://github.com/imxieyi/Kernarium",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 17 未达 60 线"
+    },
+    {
+      "name": "Hut-hzf/ung220z-tool",
+      "url": "https://github.com/Hut-hzf/ung220z-tool",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Eynnzerr/TelemetryCleaner",
+      "url": "https://github.com/Eynnzerr/TelemetryCleaner",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "FrigadeHQ/yogurt",
+      "url": "https://github.com/FrigadeHQ/yogurt",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "WhiteBr1ck/agy-powertools",
+      "url": "https://github.com/WhiteBr1ck/agy-powertools",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "jhaizhou-ops/S2Arm",
+      "url": "https://github.com/jhaizhou-ops/S2Arm",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "deepseek-ai/chat-demo",
+      "url": "https://github.com/deepseek-ai/chat-demo",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "DIYgod/pinky",
+      "url": "https://github.com/DIYgod/pinky",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "sybil-solutions/inference-optimisation-skill",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "opensetlabs/openset-llm",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Kianuni/Erosion-CN",
+      "url": "https://github.com/Kianuni/Erosion-CN",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "4lwayz/portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "tangerineturtle1/NX2navi",
+      "url": "https://github.com/tangerineturtle1/NX2navi",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "microsoft/FreeHand",
+      "owner": "microsoft",
+      "name": "FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "stars": 2592,
+      "todayStars": null,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 72,
+      "sizeKb": 11052,
+      "createdAt": "2026-11-17T09:07:41Z",
+      "pushedAt": "2026-12-05T19:52:08Z",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme-header-dark.svg?v=bold-2\">\n    <img src=\"docs/assets/readme-header-light.svg?v=bold-2\" alt=\"Freehand. Give the model a freehand!\" width=\"640\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://microsoft.github.io/FreeHand/\"><img alt=\"Project Page\" src=\"https://img.shields.io/badge/project_page-FreeHand-FF8A2A?style=for-the-badge&labelColor=0B0B0C\"></a>\n  <a href=\"https://arxiv.org/abs/2612.02442\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2612.02442-FF4A4A?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=0B0B0C\"></a>\n  <a href=\"https://pypi.org/project/freehand-ai/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/freehand-ai?style=for-the-badge&logo=pypi&logoColor=white&labelColor=0B0B0C&color=0E9FD8\"></a>\n  <a href=\"pyproject.toml\"><img alt=\"Python 3.10+\" src=\"https://img.shields.io/badge/python-3.10+-D43DD0?style=for-the-badge&logo=python&logoColor=white&labelColor=0B0B0C\"></a>\n  <a href=\"LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/license-MIT-3A78FF?style=for-the-badge&labelColor=0B0B0C\"></a>\n</p>\n\n<p align=\"center\"><b>English</b> · <a href=\"README.zh-CN.md\">简体中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ko.md\">한국어</a> · <a href=\"README.fr.md\">Français</a> · <a href=\"README.es.md\">Español</a></p>\n\n# Freehand\n\n<!-- agentopt-series-line:start -->\n> 🧭 **Freehand is part of the AgentOpt series**, which covers each part of an agent system: [SkillLens](https://microsoft.github.io/SkillLens/) · [SkillOpt](https://microsoft.github.io/SkillOpt/) · [Resource2Skill](https://microsoft.github.io/Resource2Skill/) · [EnvOpt](https://microsoft.github.io/EnvOpt/) · [EvalOpt](https://microsoft.github.io/EvalOpt/) · **Freehand**. See the [AgentOpt series page](https://microsoft.github.io/SkillOpt/agentopt/).\n<!-- agentopt-series-line:end -->\n\n**An agent harness that leaves the decisions to the model.**\n\nFree",
+      "score": 82,
+      "grade": "A",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个让大模型自主决策并执行命令的开源代理框架，专注于低成本的代码生成与调试。",
+        "plain": "用 AI 写代码比直接用 ChatGPT 更快、更便宜，因为它能直接在终端里操作文件。",
+        "what": "封装成桌面应用或 IDE 插件，提供更友好的模型选择和任务管理界面。",
+        "who": "需要提升开发效率的独立开发者、外包人员。",
+        "how": "开发图形界面，集成主流 LLM API，提供付费的高级模型调用服务。",
+        "hours": "60",
+        "risk": "模型幻觉导致代码错误，或依赖的模型 API 变动。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "Immortal-Protocols/lastbook",
+      "owner": "Immortal-Protocols",
+      "name": "lastbook",
+      "url": "https://github.com/Immortal-Protocols/lastbook",
+      "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
+      "stars": 3235,
+      "todayStars": 10,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 218,
+      "sizeKb": 34340,
+      "createdAt": "2026-11-12T23:49:03Z",
+      "pushedAt": "2026-12-06T02:35:33Z",
+      "topics": [],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "# Lastbook\n\n[Tiếng Việt · Hướng dẫn cài đặt và sử dụng ngoại tuyến](docs/quickstart.vi.md)\n\nLastbook is a community built and maintained offline survival library for Mac, Windows and Linux. Point your AI to our repo and contribute to humanity's survival. It puts manuals, videos, encyclopedias, an offline map and\nshort practical guides on one computer. After setup, it works offline. The desktop sidebar opens Videos, Map and Chat.\nChat answers questions using the library, including the offline encyclopedias when they are present, and links to its sources.\nChoose **Appearance** in the sidebar, phone header, or setup page for System, Light or Dark.\n\nWebsite: <https://lastbook.org>. Contact: hello@lastbook.org.\n\n> Lastbook’s original code and documentation are licensed under the [MIT License](LICENSE).\n> Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.\n\n## Release status\n\n| Platform | Version | Status |\n|---|---|---|\n| macOS (Apple Silicon, macOS 14 or later) | 1.1.27 | Live on lastbook.org, signed and notarized |\n| Windows (64-bit, Windows 10 or later) | 1.1.27 | Live on lastbook.org, Authenticode signed |\n| Linux (Ubuntu 24.04 or 26.04 LTS, x86_64) | 1.1.27 | Ubuntu packages; installation instructions below |\n\n## iPad (development preview, source only)\n\nA native iPad app (Videos, Map and Chat, offline, with optional on-device AI) is in [`mobile/ipad/`](mobile/ipad/).\n- It is source for contributors to build and sign themselves.\n- There is no App Store, TestFlight or downloadable iPad build.\n- See [mobile/ipad/README.md](mobile/ipad/README.md) for what works, the current limitations and how to build it.\n\n## Install on Linux\n\nThe Linux packages target **Ubuntu 24.04 LTS and Ubuntu 26.04 LTS on Intel/AMD x86_64 computers**, one package for each. Download\n[Lastbook for Ubuntu 24.04](https://downloads.lastbook.org/Lastbook_1.1.27_amd64.deb) (or [for Ubuntu 26.04](https://downloads.lastbook.org/Lastbook_1.1.27_ubuntu26.04_amd64.deb)), then in",
+      "score": 79,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个离线运行的生存知识库，包含手册、地图、视频和实用指南。",
+        "plain": "卖给那些担心断网断电或需要离线查阅资料的人（如户外爱好者、生存主义者）。",
+        "what": "整理并打包更多生存类书籍、视频教程或离线地图数据。",
+        "who": "户外生存爱好者、准备不足的家庭、数据备份需求者。",
+        "how": "提供资源更新订阅服务，出售整理好的离线数据包。",
+        "hours": "50",
+        "risk": "资源版权问题，或数据更新滞后导致信息过时。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "nexu-io/opengame",
+      "owner": "nexu-io",
+      "name": "opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 5662,
+      "todayStars": 169,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "openIssues": 116,
+      "sizeKb": 1734016,
+      "createdAt": "2026-11-25T10:35:45Z",
+      "pushedAt": "2026-12-05T20:27:12Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\"><img src=\"docs/readme/opengame-logo.svg\" width=\"400\" alt=\"OpenGame\"></p>\n\n<p align=\"center\"><strong>The First Super Game Agent — Ship Your First $100K Game</strong></p>\n\n<p align=\"center\">\n  <img src=\"docs/readme/opengame-hero.webp\" width=\"100%\" alt=\"OpenGame — The First Super Game Agent. Remix, re-style, test, and publish playable 3D, anime, pixel, and 9:16 mini-games from 25 built-in playable templates across 22 local AI agents.\">\n</p>\n\n<p align=\"center\">\n  <a href=\"package.json\"><img src=\"docs/readme/badges/node.svg\" alt=\"Node.js 22.18+\"></a>\n  <a href=\"LICENSE\"><img src=\"docs/readme/badges/license.svg\" alt=\"Apache 2.0 license\"></a>\n  <a href=\"https://github.com/nexu-io/open-design\"><img src=\"docs/readme/badges/built-by-opendesign.svg\" alt=\"Built by OpenDesign\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://go.open-design.ai/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=opengame&amp;utm_content=readme_en\"><img src=\"docs/readme/badges/opendesign-go.svg\" alt=\"OpenDesign Go model subscriptions\" /></a>\n  <a href=\"https://discord.com/invite/M7NnHS9gNa\"><img src=\"docs/readme/badges/discord.svg\" alt=\"Join the OpenGame Discord\" /></a>\n  <a href=\"https://x.com/OpenDesignHQ\"><img src=\"docs/readme/badges/x-opendesignhq.svg\" alt=\"OpenDesign on X (@OpenDesignHQ)\" /></a>\n  <a href=\"https://x.com/OpenDesignDevs\"><img src=\"docs/readme/badges/x-opendesigndevs.svg\" alt=\"OpenDesign Developers on X (@OpenDesignDevs)\" /></a>\n  <a href=\"https://www.youtube.com/channel/UChtshixMhvtgBWzoD9R_Qfg\"><img src=\"docs/readme/badges/youtube.svg\" alt=\"OpenDesign on YouTube\" /></a>\n</p>\n\n<p align=\"center\"><a href=\"#quick-start\">Quick Start</a> · <a href=\"#agent-wall\">Agents</a> · <a href=\"#showcase\">Playable Templates</a> · <a href=\"#features\">Why OpenGame</a> · <a href=\"#publish-monetize\">Publish &amp; Monetize</a> · <a href=\"#technical-guide\">Setup &amp; MCP</a> · <a href=\"#community\">Community</a></p>\n\n<div align=\"center\">\n\n**English** · [简体中文](README.zh-CN.md)",
+      "score": 77,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "基于 AI 代理的超级游戏生成器，支持 Unity/Unreal，可一键发布游戏和可玩广告。",
+        "plain": "让普通人不用懂代码也能快速生成游戏并上架赚钱。",
+        "what": "深度定制 AI 游戏生成流程，增加特定风格模板或特定平台适配。",
+        "who": "想做游戏但没技术的个人开发者，小团队。",
+        "how": "出售现成的游戏模板、定制化生成服务或 SaaS 订阅。",
+        "hours": "80",
+        "risk": "平台审核拒签，游戏质量低导致用户流失。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "Lemxy/WinRust",
+      "owner": "Lemxy",
+      "name": "WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 2650,
+      "todayStars": null,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "openIssues": 67,
+      "sizeKb": 2355,
+      "createdAt": "2026-11-17T14:27:06Z",
+      "pushedAt": "2026-12-03T16:52:28Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\"><img src=\"assets/logo.svg\" alt=\"WinRust\" width=\"140\"></p>\n\n<h1 align=\"center\">WinRust</h1>\n\n<p align=\"center\"><b>Your Windows, minus the bloat.</b><br>The taskbar, File Explorer, file search and Task Manager rebuilt in Rust: native, tiny and fast.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Lemxy/WinRust/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Lemxy/WinRust?style=for-the-badge&logo=github&label=release&color=B7410E\" alt=\"Latest release\"></a>\n  <a href=\"https://github.com/Lemxy/WinRust/releases\"><img src=\"https://img.shields.io/github/downloads/Lemxy/WinRust/total?style=for-the-badge&label=downloads&color=0078D4\" alt=\"Downloads\"></a>\n  <a href=\"https://github.com/Lemxy/WinRust/actions/workflows/build.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/Lemxy/WinRust/build.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=build\" alt=\"Build\"></a>\n  <a href=\"https://discord.gg/5H4r7kBsxP\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white\" alt=\"Discord\"></a>\n</p>\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?style=flat-square\" alt=\"Windows 10 | 11 x64\">\n  <img src=\"https://img.shields.io/badge/made%20with-Rust-B7410E?style=flat-square&logo=rust&logoColor=white\" alt=\"Rust\">\n  <img src=\"https://img.shields.io/badge/no-.NET%20%C2%B7%20Electron-6E5494?style=flat-square\" alt=\"No .NET, no Electron\">\n  <img src=\"https://img.shields.io/badge/license-MIT%20%7C%20Apache--2.0-555?style=flat-square\" alt=\"License\">\n  <a href=\"https://github.com/Lemxy/WinRust/stargazers\"><img src=\"https://img.shields.io/github/stars/Lemxy/WinRust?style=flat-square&logo=github&color=E3B341\" alt=\"Stars\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Lemxy/WinRust/releases/latest\"><b>⬇ Download WinRust.exe</b></a> ·\n  <a href=\"#install\">Install</a> ·\n  <a href=\"#what-gets-installed\">What's ",
+      "score": 77,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "用 Rust 重写的 Windows 原生桌面组件，旨在替代任务栏、文件管理器等系统工具。",
+        "plain": "卖给讨厌 Windows 默认臃肿界面，追求轻量高效体验的用户。",
+        "what": "优化文件管理器的交互逻辑，增加系统监控或清理功能。",
+        "who": "极客用户、追求系统纯净度的电脑用户。",
+        "how": "优化 UI/UX，提供付费的高级清理或监控插件。",
+        "hours": "60",
+        "risk": "系统兼容性问题，杀毒软件误报。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "ZiChuanLan/freebie-radar",
+      "owner": "ZiChuanLan",
+      "name": "freebie-radar",
+      "url": "https://github.com/ZiChuanLan/freebie-radar",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "stars": 4337,
+      "todayStars": 751,
+      "language": "TypeScript",
+      "license": "MIT",
+      "openIssues": 0,
+      "sizeKb": 9335,
+      "createdAt": "2026-11-12T09:08:11Z",
+      "pushedAt": "2026-12-05T11:28:34Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<div align=\"center\">\n  <img src=\"docs/logo.svg\" alt=\"Resource Radar Logo\" width=\"88\" height=\"88\" />\n  <h1>资源雷达 · Resource Radar</h1>\n  <p><strong>全网福利、黑五好价、拼车交易、开源项目与新闻资讯的多兴趣自托管聚合雷达站</strong></p>\n  <p>六大内容形态分流 · 28 类分频道目录 · 统一屏蔽词省额度 · AI 语义定级 · 多路由精准推送</p>\n\n  ---\n  <a href=\"https://trendshift.io/repositories/356297?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-356297\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/356297/daily?language=TypeScript\" alt=\"ZiChuanLan%2Ffreebie-radar | Trendshift\" width=\"250\" height=\"55\"/></a>\n  <a href=\"https://trendshift.io/repositories/356297?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-356297\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/356297/weekly?language=TypeScript\" alt=\"ZiChuanLan%2Ffreebie-radar | Trendshift\" width=\"250\" height=\"55\"/></a>\n\n  <p>\n    <a href=\"README.md\">简体中文</a> · <a href=\"README.en.md\">English</a> · <a href=\"README.ja.md\">日本語</a>\n  </p>\n\n  <p>\n    <a href=\"https://github.com/ZiChuanLan/freebie-radar/releases\"><img src=\"https://img.shields.io/github/v/tag/ZiChuanLan/freebie-radar?label=release&color=2563eb\" alt=\"Release\" /></a>\n    <a href=\"https://hub.docker.com/r/zichuanlan/freebie-radar\"><img src=\"https://img.shields.io/docker/pulls/zichuanlan/freebie-radar?logo=docker&logoColor=white\" alt=\"Docker Pulls\" /></a>\n    <a href=\"https://hub.docker.com/r/zichuanlan/freebie-radar\"><img src=\"https://img.shields.io/docker/image-size/zichuanlan/freebie-radar/latest?logo=docker&logoColor=white&label=image\" alt=\"Image Size\" /></a>\n    <img src=\"https://img.shields.io/badge/Node.js-%E2%89%A522.5-339933?logo=nodedotjs&logoColor=white\" alt=\"Node.js\" />\n    <img src=\"https://img.shields.io/badge/License-MIT-blue.svg\" alt=\"MIT License\" />\n  </p>\n</div>\n\n---\n\n**资源雷达** 是一款开箱即用的多兴趣信息聚合与精准推送工作台。它从开发者社区、游戏平台、软件限免站、GitHub、Reddit、Blues",
+      "score": 76,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 8,
+        "需求真实": 6,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个聚合全网福利资讯的雷达站，通过 AI 过滤假福利并自动推送到 Telegram。",
+        "plain": "卖给喜欢薅羊毛、找优惠的人，或者做流量变现。",
+        "what": "增加特定垂直领域的福利源（如软件会员、云服务试用），优化推送算法。",
+        "who": "精打细算的网民，流量主。",
+        "how": "增加广告位，提供高级会员服务（无广告/优先推送）。",
+        "hours": "50",
+        "risk": "平台封禁账号，福利失效导致用户流失。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "Nwflower/Reims-Go",
+      "owner": "Nwflower",
+      "name": "Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 2558,
+      "todayStars": null,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "openIssues": 46,
+      "sizeKb": 7333,
+      "createdAt": "2026-11-28T10:38:22Z",
+      "pushedAt": "2026-12-05T16:54:13Z",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <strong>English</strong> · <a href=\"./README.zh-CN.md\">简体中文</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://reims.dev/en\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"./.github/readme/banner-dark.svg\" />\n      <img src=\"./.github/readme/banner-light.svg\" width=\"440\" alt=\"Reims-Go\" />\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <strong>A macOS virtual machine for Windows. GPU-accelerated, ready out of the box.</strong>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/macOS-Tahoe%2026-3b8cff?style=flat-square&logo=apple&logoColor=white&labelColor=1f2433\" alt=\"macOS Tahoe 26\" />\n  <img src=\"https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-3b8cff?style=flat-square&labelColor=1f2433\" alt=\"Windows 10 | 11 x64\" />\n  <a href=\"https://github.com/Nwflower/Reims-Go/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Nwflower/Reims-Go?style=flat-square&label=release&color=3b8cff&labelColor=1f2433\" alt=\"Latest release\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache--2.0-3b8cff?style=flat-square&labelColor=1f2433\" alt=\"License Apache-2.0\" /></a>\n  <a href=\"https://discord.gg/Tj682rW5rS\"><img src=\"https://img.shields.io/badge/Discord-Join-3b8cff?style=flat-square&logo=discord&logoColor=white&labelColor=1f2433\" alt=\"Discord\" /></a>\n  <a href=\"https://qm.qq.com/q/TBmRJlVbSo\"><img src=\"https://img.shields.io/badge/QQ%20Group-1136042744-3b8cff?style=flat-square&logo=qq&logoColor=white&labelColor=1f2433\" alt=\"QQ Group 1136042744\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/385884?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-385884\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/385884/daily?language=Go\" alt=\"Nwflower%2FReims-Go | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/N",
+      "score": 70,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 16,
+        "中文友好": 8,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "在 Windows 上运行带 GPU 加速的 macOS 虚拟机的便携式工具。",
+        "plain": "卖给想在 Windows 上体验 macOS 的开发者或设计师。",
+        "what": "优化虚拟机性能，简化安装步骤，增加图形界面管理工具。",
+        "who": "Mac 用户、跨平台开发者。",
+        "how": "提供打包好的安装包，提供付费的技术支持或定制镜像。",
+        "hours": "60",
+        "risk": "硬件兼容性差，虚拟机不稳定。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "Noniv/abyssal-garden",
+      "owner": "Noniv",
+      "name": "abyssal-garden",
+      "url": "https://github.com/Noniv/abyssal-garden",
+      "description": "A dreamy underwater world you can swim through in your browser: swaying kelp forests, sunbeams, a sunken ship and manta rays. Everything is generated by code with WebGPU (no images, models or sound files), all in a single 97 KB HTML file.",
+      "stars": 3216,
+      "todayStars": 13,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 17,
+      "sizeKb": 1768,
+      "createdAt": "2026-11-12T13:57:34Z",
+      "pushedAt": "2026-11-14T17:41:33Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# Abyssal Garden\n\n**A dreamy underwater world you can swim through, right in your browser.**\n\nTowering kelp forests, sunbeams pouring through a rippling surface, a sunken ship, manta rays gliding overhead.\nAnd all of it is made by code: no images, no 3D models, no sound files. The whole world fits in **one 96 KB HTML file**.\n\n![Kelp forest with a stone whale tail and a manta ray](.github/screenshots/whale-fluke.jpg)\n\n## Try it\n\n1. Download [`index.html`](index.html).\n2. Open it in **Chrome** or **Edge** on a desktop computer.\n3. Wait a few seconds while the world is built, then press **Dive in** and start swimming.\n\nNothing to install, and it works offline. It needs a browser with **WebGPU**. If you see *\"This scene needs WebGPU\"*, update your browser or switch to Chrome / Edge.\n\n## What's down there\n\n- **Kelp forests** that sway in the current and sparkle with tiny gold and green specks\n- **Light rays** streaming down from a wavy surface, with shimmering caustics on the sea floor\n- **A sunken wooden ship**, a **giant stone whale tail**, rock arches, canyons and floating boulders\n- **Manta rays**, schools of fish, rising bubbles and drifting particles\n- **A purple grotto** with glowing magenta ground cover, coral and barrel sponges\n- **A soundscape** made up as you listen: a deep rumble, distant whale calls, soft chimes and bubbles\n\n| | |\n|---|---|\n| ![Shipwreck](.github/screenshots/shipwreck.jpg) | ![Looking up through the kelp](.github/screenshots/kelp-forest.jpg) |\n| ![Barrel sponges](.github/screenshots/sponge-garden.jpg) | ![Light rays over the kelp basin](.github/screenshots/light-rays.jpg) |\n\n![The purple grotto](.github/screenshots/purple-grotto.jpg)\n\n## Controls\n\n| | Keyboard & mouse |\n|---|---|\n| Look around | Move the mouse |\n| Swim | `W` `A` `S` `D` |\n| Up / down | `E` / `Q` |\n| Swim faster | Hold `Shift` |\n| Jump to a viewpoint | `1` to `6` (the spots in the screenshots) |\n| Menu | `Esc` releases the mouse and opens the menu with the list of controls; *",
+      "score": 69,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个纯代码生成的梦幻水下世界，所有画面都在单个 HTML 文件中，无需外部素材。",
+        "plain": "卖给需要炫酷网页背景、3D 展示页面的客户。",
+        "what": "增加更多交互功能（如潜水深度变化、生物互动），适配移动端。",
+        "who": "网页设计师、需要 3D 视觉效果的客户。",
+        "how": "定制化开发，出售 3D 场景源码。",
+        "hours": "40",
+        "risk": "浏览器兼容性问题，WebGPU 支持度限制。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "CzzzzzzJ/mdldm-maitian",
+      "owner": "CzzzzzzJ",
+      "name": "mdldm-maitian",
+      "url": "https://github.com/CzzzzzzJ/mdldm-maitian",
+      "description": "麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏",
+      "stars": 2746,
+      "todayStars": 23,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 2,
+      "sizeKb": 7903,
+      "createdAt": "2026-11-14T03:59:22Z",
+      "pushedAt": "2026-12-05T11:42:49Z",
+      "topics": [
+        "automation",
+        "chrome-extension",
+        "creator-tools",
+        "dashboard",
+        "feishu",
+        "social-media"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\"><img src=\"docs/readme/banner.png\" alt=\"麦田 · 给多平台博主的开源工作台\" /></p>\n\n<p align=\"center\">\n  <a href=\"https://maitian.mdldm.club/?utm_source=github&utm_medium=readme&utm_campaign=maitian-readme\"><img src=\"https://img.shields.io/badge/官网-maitian.mdldm.club-7B5CFF\" alt=\"官网\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-2ea44f\" alt=\"MIT\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows-1c1a16?logo=apple\" alt=\"macOS | Windows\" />\n  <img src=\"https://img.shields.io/badge/Node.js-%E2%89%A5%2022.5-5FA04E?logo=nodedotjs&logoColor=white\" alt=\"Node 22.5+\" />\n  <a href=\"https://chromewebstore.google.com/detail/eaaipbilkhibicihiollecmbpneikpnj\"><img src=\"https://img.shields.io/badge/Chrome-麦田发布助手-F2B21B?logo=googlechrome&logoColor=white\" alt=\"麦田发布助手\" /></a>\n  <a href=\"https://github.com/CzzzzzzJ/mdldm-maitian/stargazers\"><img src=\"https://img.shields.io/github/stars/CzzzzzzJ/mdldm-maitian?style=social\" alt=\"Stars\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#一行装好\">一行装好</a> ·\n  <a href=\"#看它跑一遍\">看它跑一遍</a> ·\n  <a href=\"#怎么配合\">怎么配合</a> ·\n  <a href=\"#各平台的坑实战总结\">各平台的坑</a> ·\n  <a href=\"docs/faq.md\">常见问题</a> ·\n  <a href=\"SHOWCASE.md\">用户案例</a> ·\n  <a href=\"CONTRIBUTING.md\">参与贡献</a> ·\n  <a href=\"#作者\">作者</a>\n</p>\n\n> **一句话**：麦田是 Agent 驱动的自媒体发布工作台——你对 AI 说一句「整理发布」，一期视频填好七个平台，数据每天自己回来。\n> **一行装好**：`bash -c \"$(curl -fsSL https://raw.githubusercontent.com/CzzzzzzJ/mdldm-maitian/main/scripts/install.sh)\"`（Windows 见[下文](#一行装好)）· 用麦田做出了东西？[来晒案例](SHOWCASE.md)\n\n一个人做内容，要发六七个平台，每个平台的文案、封面、发布形式都不一样；发完还想知道哪期起来了、哪个平台涨粉、哪个平台真的带来了付费。麦田就是我自己每天在用的那套工作台：\n\n1. **发得出去**：一期视频分批填好 B站、抖音、小红书、视频号、YouTube、X、Instagram，提前排进「分发计划」，到点发布、自动取链接。快手是可选平台，在 `batches` 里写上 `kuaishou` 才启用。\n2. **看得清楚**：每期在每个平台的播放、互动，各平台粉丝，每天自动采、长期留存；手机上看大屏，飞书群推卡片。\n3. **算得出钱**：接上你自己的站点，看哪一期、哪个平台带来了注册和收入。\n\n> 跑在一台常开的 Mac 或 Windows 电脑上，用你自己登录好的浏览器操作各平台，**不存任何平台密码**。国内四家只填写不发布，最后一下由你自己点。\n\n## 看它跑一遍\n\n<p align=\"center\"><img src=\"https://github.com/CzzzzzzJ/mdldm-maitian/releases/download/med",
+      "score": 83,
+      "grade": "A",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 15,
+        "需求真实": 6,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "内容创作",
+      "landing": {
+        "intro": "一个开源的自媒体多平台发布中控系统，支持视频号、抖音、B站等平台，并集成飞书通知。",
+        "plain": "卖给需要管理多个自媒体账号的博主，帮他们一键分发和监控数据。",
+        "what": "增加更多平台支持（如小红书），优化发布失败重试机制，增加数据分析报表。",
+        "who": "知名博主、MCN 机构、多账号运营者。",
+        "how": "提供 SaaS 订阅服务，或出售私有化部署方案。",
+        "hours": "70",
+        "risk": "平台反爬虫机制封号，接口变动导致功能失效。"
+      },
+      "revisit": true
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}

@@ -188,7 +188,7 @@
     "direction": "通用工具"
   },
   "Immortal-Protocols/lastbook": {
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "direction": "通用工具"
   },
   "ItsNotRexed/Leonida": {
@@ -248,11 +248,11 @@
     "direction": "通用工具"
   },
   "nexu-io/opengame": {
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "direction": "通用工具"
   },
   "ZiChuanLan/freebie-radar": {
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "direction": "通用工具"
   },
   "caru-ini/stack-diagram": {
@@ -260,7 +260,7 @@
     "direction": "通用工具"
   },
   "Noniv/abyssal-garden": {
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "direction": "通用工具"
   },
   "alesha-pro/llm.asm": {
@@ -317,6 +317,18 @@
   },
   "baidu/Unlimited-SVG": {
     "date": "2026-12-04",
+    "direction": "通用工具"
+  },
+  "microsoft/FreeHand": {
+    "date": "2026-12-06",
+    "direction": "通用工具"
+  },
+  "Lemxy/WinRust": {
+    "date": "2026-12-06",
+    "direction": "通用工具"
+  },
+  "Nwflower/Reims-Go": {
+    "date": "2026-12-06",
     "direction": "通用工具"
   }
 }
