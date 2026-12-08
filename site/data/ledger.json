@@ -216,7 +216,7 @@
     "direction": "通用工具"
   },
   "Hut-hzf/ung220z-tool": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "direction": "通用工具"
   },
   "JuneYaooo/rea-video": {
@@ -224,7 +224,7 @@
     "direction": "内容创作"
   },
   "jhaizhou-ops/S2Arm": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "direction": "通用工具"
   },
   "EL4CTEO/fast-anything": {
@@ -268,7 +268,7 @@
     "direction": "通用工具"
   },
   "WhiteBr1ck/agy-powertools": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "direction": "通用工具"
   },
   "INK-Q/agy-fast": {
@@ -276,15 +276,15 @@
     "direction": "通用工具"
   },
   "gary23w/f-ck_data_brokers": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "direction": "通用工具"
   },
   "DeadInternetStudios/100x-engineer-skill": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "direction": "通用工具"
   },
   "Kianuni/Erosion-CN": {
-    "date": "2026-12-01",
+    "date": "2026-12-08",
     "direction": "通用工具"
   },
   "sybil-solutions/inference-optimisation-skill": {
@@ -334,5 +334,13 @@
   "openai/mcpfs": {
     "date": "2026-12-07",
     "direction": "通用工具"
+  },
+  "CzzzzzzJ/mdldm-maitian": {
+    "date": "2026-12-08",
+    "direction": "内容创作"
+  },
+  "margbug01/MyDouyin": {
+    "date": "2026-12-08",
+    "direction": "内容创作"
   }
 }
