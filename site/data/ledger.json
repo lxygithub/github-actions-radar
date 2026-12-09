@@ -228,7 +228,7 @@
     "direction": "通用工具"
   },
   "EL4CTEO/fast-anything": {
-    "date": "2026-12-02",
+    "date": "2026-12-09",
     "direction": "通用工具"
   },
   "wquguru/cicada": {
@@ -272,7 +272,7 @@
     "direction": "通用工具"
   },
   "INK-Q/agy-fast": {
-    "date": "2026-12-01",
+    "date": "2026-12-09",
     "direction": "通用工具"
   },
   "gary23w/f-ck_data_brokers": {
@@ -288,15 +288,15 @@
     "direction": "通用工具"
   },
   "sybil-solutions/inference-optimisation-skill": {
-    "date": "2026-12-02",
+    "date": "2026-12-09",
     "direction": "通用工具"
   },
   "opensetlabs/openset-llm": {
-    "date": "2026-12-02",
+    "date": "2026-12-09",
     "direction": "通用工具"
   },
   "pierridotite/mobile-agent-testers": {
-    "date": "2026-12-02",
+    "date": "2026-12-09",
     "direction": "通用工具"
   },
   "DIYgod/pinky": {
@@ -342,5 +342,13 @@
   "margbug01/MyDouyin": {
     "date": "2026-12-08",
     "direction": "内容创作"
+  },
+  "igawa6/peanuts-native": {
+    "date": "2026-12-09",
+    "direction": "通用工具"
+  },
+  "HKUDS/Game-Anything": {
+    "date": "2026-12-09",
+    "direction": "通用工具"
   }
 }
