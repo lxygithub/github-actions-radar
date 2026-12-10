@@ -84,7 +84,7 @@
     "direction": "通用工具"
   },
   "openclaw/openclaw": {
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "direction": "通用工具"
   },
   "NousResearch/hermes-agent": {
@@ -236,11 +236,11 @@
     "direction": "通用工具"
   },
   "Eynnzerr/TelemetryCleaner": {
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "direction": "通用工具"
   },
   "4lwayz/portwatch-vi": {
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "direction": "通用工具"
   },
   "sarpstar/cinecode": {
@@ -304,7 +304,7 @@
     "direction": "通用工具"
   },
   "xikhar/papercraft": {
-    "date": "2026-12-03",
+    "date": "2026-12-10",
     "direction": "通用工具"
   },
   "erkamyaman/unslop-anything": {
@@ -349,6 +349,10 @@
   },
   "HKUDS/Game-Anything": {
     "date": "2026-12-09",
+    "direction": "通用工具"
+  },
+  "google/anneal": {
+    "date": "2026-12-10",
     "direction": "通用工具"
   }
 }
