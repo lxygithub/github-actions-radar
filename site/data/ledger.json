@@ -312,11 +312,11 @@
     "direction": "通用工具"
   },
   "qianyiai/KuroCat": {
-    "date": "2026-12-04",
+    "date": "2026-12-11",
     "direction": "通用工具"
   },
   "baidu/Unlimited-SVG": {
-    "date": "2026-12-04",
+    "date": "2026-12-11",
     "direction": "通用工具"
   },
   "microsoft/FreeHand": {
@@ -353,6 +353,14 @@
   },
   "google/anneal": {
     "date": "2026-12-10",
+    "direction": "通用工具"
+  },
+  "51bodila/quant-trading-math": {
+    "date": "2026-12-11",
+    "direction": "通用工具"
+  },
+  "51bodila/all-uncensored-ai": {
+    "date": "2026-12-11",
     "direction": "通用工具"
   }
 }
