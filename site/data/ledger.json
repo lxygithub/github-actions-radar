@@ -248,7 +248,7 @@
     "direction": "通用工具"
   },
   "nexu-io/opengame": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "direction": "通用工具"
   },
   "ZiChuanLan/freebie-radar": {
@@ -320,15 +320,15 @@
     "direction": "通用工具"
   },
   "microsoft/FreeHand": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "direction": "通用工具"
   },
   "Lemxy/WinRust": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "direction": "通用工具"
   },
   "Nwflower/Reims-Go": {
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "direction": "通用工具"
   },
   "openai/mcpfs": {
@@ -361,6 +361,18 @@
   },
   "51bodila/all-uncensored-ai": {
     "date": "2026-12-11",
+    "direction": "通用工具"
+  },
+  "ybblab/Jiumi": {
+    "date": "2026-12-13",
+    "direction": "通用工具"
+  },
+  "xikhar/pixelcore": {
+    "date": "2026-12-13",
+    "direction": "通用工具"
+  },
+  "Avaneesh-Inamdar/Stream-Tube-Desktop": {
+    "date": "2026-12-13",
     "direction": "通用工具"
   }
 }
