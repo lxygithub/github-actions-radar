@@ -1,0 +1,703 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T02:44:37.083Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "google/anneal",
+      "url": "https://github.com/google/anneal",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "iamajmeena/neonclipping",
+      "url": "https://github.com/iamajmeena/neonclipping",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "RMvdesi/obsidian-prism",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 52 未达 60 线"
+    },
+    {
+      "name": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "AFK-surf/xnulinux",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 48 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "zheznanohana/nekodrop",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "reason": "分数 43 未达 60 线"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "reason": "分数 34 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 17 未达 60 线"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Lemxy/WinRust",
+      "url": "https://github.com/Lemxy/WinRust",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "saadkamal/opensky",
+      "owner": "saadkamal",
+      "name": "opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "stars": 3125,
+      "todayStars": null,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 84,
+      "sizeKb": 89484,
+      "createdAt": "2026-12-14T22:23:08Z",
+      "pushedAt": "2026-12-17T01:52:40Z",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/\"><img src=\"docs/banner.png\" width=\"600\" alt=\"Opensky — Your desktop, by voice or text.\"></a>\n</p>\n\n# The best open-source alternative to OpenAI Skydive\n\n**Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or [run offline with Ollama and Whisper](docs/local.md).\n\n**[Download Opensky](#download)** · [33-second demo](https://saadkamal.github.io/opensky/#demo) · [Quick start](#quick-start) · [Compare with Skydive](#opensky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)\n\n[Community discussions](https://github.com/saadkamal/opensky/discussions) · [Roadmap and where to help](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [How decisions are made](GOVERNANCE.md)\n\n<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/#demo\"><img src=\"docs/demo/opensky.gif\" width=\"640\" alt=\"Asked to pull up reviews for a pink camera, Opensky opens the review and spots that it covers the white version.\"></a>\n</p>\n\n**“Can you pull up the reviews?”** I was shopping for a pink camera. Opensky found the only review and pointed out that it was for the white version. [How I recorded it](#shopping-by-voice).\n\n<p align=\"center\">\n  <a href=\"https://github.com/saadkamal/opensky/actions/workflows/ci.yml\"><img alt=\"Build and test\" src=\"https://github.com/saadkamal/opensky/actions/workflows/ci.yml/badge.svg\"></a>\n  <a href=\"https://github.com/saadkamal/opensky/releases\"><img alt=\"GitHub release\" src=\"https://img.shields.io/github/v/release/saadkamal/opensky?color=2768ed&amp;label=download\"></a>\n  <a href=\"LICENSE\"><img alt=\"MIT license\" src=\"https://img.shields.io/badge/license-MIT-1767d6\"></a>\n  <a href=\"docs/linux.md\"><img alt=\"Omarchy setup\" src=\"ht",
+      "score": 79,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一款开源的跨平台桌面自动化工具，支持通过语音或文本指令控制电脑应用、点击和输入。",
+        "plain": "把这款桌面控制工具做成付费版，卖给那些想用 AI 自动化处理重复办公任务的人。",
+        "what": "开发 SaaS 订阅功能，集成更多 AI 模型接口，优化 UI 交互。",
+        "who": "需要自动化办公的程序员、数据录入员、追求效率的自由职业者。",
+        "how": "提供云端 API 服务或桌面客户端的付费订阅。",
+        "hours": "20-30 小时",
+        "risk": "隐私担忧，用户担心 AI 控制 PC 的安全性。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "onekb/OpenUU",
+      "owner": "onekb",
+      "name": "OpenUU",
+      "url": "https://github.com/onekb/OpenUU",
+      "description": "",
+      "stars": 3026,
+      "todayStars": null,
+      "language": "Swift",
+      "license": "MIT",
+      "openIssues": 34,
+      "sizeKb": 29094,
+      "createdAt": "2026-11-20T07:01:28Z",
+      "pushedAt": "2026-12-17T01:39:55Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <img src=\"./apps/macos/Resources/BrandMark.png\" width=\"92\" alt=\"OpenUU Logo\" />\n</p>\n\n<h1 align=\"center\">OpenUU</h1>\n\n<p align=\"center\">\n  <b>English</b> · <a href=\"./README.zh-CN.md\">简体中文</a> · <a href=\"https://openuu.1kb.ren\">Website</a>\n</p>\n\n<p align=\"center\">\n  <b>Free, open-source remote desktop that can put a single app from another computer on your screen as a real window.</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/onekb/OpenUU/releases/latest\"><img src=\"https://img.shields.io/github/v/release/onekb/OpenUU?style=flat-square&color=18181b&label=Release\" alt=\"Latest Release\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-3f3f46?style=flat-square\" alt=\"MIT License\" /></a>\n  <a href=\"https://github.com/onekb/OpenUU/stargazers\"><img src=\"https://img.shields.io/github/stars/onekb/OpenUU?style=flat-square&color=18181b\" alt=\"GitHub Stars\" /></a>\n</p>\n\n<p align=\"center\">\n  <b><a href=\"https://github.com/onekb/OpenUU/releases/latest\">Download</a></b> ·\n  <b><a href=\"https://openuu.1kb.ren/web/\">Open in Browser →</a></b> ·\n  <a href=\"#single-app-window-mode\">Single-App Windows</a> ·\n  <a href=\"#mobile-snug-style-touch-workspace\">Mobile</a> ·\n  <a href=\"#desktop-app\">Desktop App</a> ·\n  <a href=\"#quick-start\">Quick Start</a> ·\n  <a href=\"#platforms-and-download\">Platforms</a> ·\n  <a href=\"#browser-web-client\">Web Client</a> ·\n  <a href=\"#key-features\">Features</a> ·\n  <a href=\"#self-hosting\">Self-Hosting</a> ·\n  <a href=\"#build-from-source\">Build</a>\n</p>\n\n> [!IMPORTANT]\n> **Official Channels & Anti-Fraud Notice ([#66](https://github.com/onekb/OpenUU/issues/66))**\n> - **Open-Source Repository**: [https://github.com/onekb/OpenUU](https://github.com/onekb/OpenUU) · **Official Website**: [https://openuu.1kb.ren/](https://openuu.1kb.ren/)\n> - **Contact & Support**: Only via [GitHub Issues](https://github.com/onekb/OpenUU/issues)\n> - **Official Community Groups**: Only available via the **Community / Join G",
+      "score": 71,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 16,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一款开源远程桌面软件，能将远程电脑上的单个应用以真实窗口形式嵌入当前屏幕。",
+        "plain": "把这款单窗口远程桌面工具做成轻量级、低延迟的付费应用，卖给需要远程协作但不想共享整个桌面的用户。",
+        "what": "优化传输协议降低延迟，增加屏幕共享和文件传输功能。",
+        "who": "需要远程协助的 IT 管理员、远程办公的程序员、设计师。",
+        "how": "打包成桌面客户端应用，提供按月或按年订阅。",
+        "hours": "15-25 小时",
+        "risk": "网络延迟导致体验差，或者面临 TeamViewer 等巨头的竞争。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "rokartur/rscode",
+      "owner": "rokartur",
+      "name": "rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "stars": 11905,
+      "todayStars": 648,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "openIssues": 258,
+      "sizeKb": 1349167,
+      "createdAt": "2026-11-25T10:08:13Z",
+      "pushedAt": "2026-12-17T01:19:46Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<h1 align=\"center\">\n  <img src=\"port/assets/readme-banner.png\" alt=\"RSCode — Visual Studio Code, rebuilt in Rust\" width=\"100%\">\n</h1>\n\n<p align=\"center\">\n  <a href=\"#download\"><b>Download</b></a>\n  &nbsp;·&nbsp;\n  <a href=\"#benchmark\">Benchmark</a>\n  &nbsp;·&nbsp;\n  <a href=\"#coverage\">Coverage</a>\n  &nbsp;·&nbsp;\n  <a href=\"#translation\">Translation</a>\n  &nbsp;·&nbsp;\n  <a href=\"#build\">Build</a>\n</p>\n\n<p align=\"center\">\n  Use your VS Code settings, shortcuts and extensions on macOS, Linux and Windows.\n</p>\n\n## Benchmark\n\n[Compare RSCode with VS Code and Zed in the latest release notes](https://github.com/rokartur/rscode/releases/latest).\n\n![RSCode editing its own Rust source in the Dark Modern theme](port/assets/readme-editor.png)\n\n## Coverage\n\n<!-- coverage:start -->\n![647 of 677 items done. 412 of the 442 parts of VS Code 1.151.0 the port covers match upstream 1:1.](port/assets/coverage.svg)\n\nThe [ledger](port/ledger.md) tracks 442 parts and 235 milestone tasks. A part matches VS Code 1:1 when upstream tests or a named check against VS Code pass. The count excludes 156 parts left out by design.\n\n<details><summary>30 parts with open gaps · Area and milestone details</summary>\n\nEach part counts once, even when several issues describe its gaps.\n\n- `workbench/contrib/webview` · 7 gaps · [#595](https://github.com/rokartur/rscode/issues/595), [#444](https://github.com/rokartur/rscode/issues/444), [#414](https://github.com/rokartur/rscode/issues/414), [#402](https://github.com/rokartur/rscode/issues/402), [#366](https://github.com/rokartur/rscode/issues/366), [#14](https://github.com/rokartur/rscode/issues/14)\n- `editor/browser` · 5 gaps · [#526](https://github.com/rokartur/rscode/issues/526), [#477](https://github.com/rokartur/rscode/issues/477), [#455](https://github.com/rokartur/rscode/issues/455), [#421](https://github.com/rokartur/rscode/issues/421), [#420](https://github.com/rokartur/rscode/issues/420)\n- `workbench/contrib/terminal` · 3 gaps · [#748](https://git",
+      "score": 69,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一款使用 Rust 语言重构的跨平台代码编辑器，对标 Visual Studio Code。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "xikhar/papercraft",
+      "owner": "xikhar",
+      "name": "papercraft",
+      "url": "https://github.com/xikhar/papercraft",
+      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "stars": 4775,
+      "todayStars": 37,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 2,
+      "sizeKb": 15592,
+      "createdAt": "2026-11-21T00:29:56Z",
+      "pushedAt": "2026-12-15T19:50:40Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# papercraft\n\nAn agent skill for building games, interactive scenes, web pages, animations and videos in one handcrafted\n**pop-up papercraft style**, for any subject: printed cardstock pieces with thin cut edges that fold up on hinges from\na printed ground, soft layered shadows coloured by the world, a tilt-shift macro lens looking down into the world,\ncalm hinge motion and soft paper sounds.\n\n[![An atlas opens into a paper stage and a whale lifts out of the page](skills/papercraft/assets/gallery/motion/atlas.webp)](skills/papercraft/references/gallery.md#10-paper-in-motion)\n\n*The Library Below the Tide* · [Play the 10.2-second excerpt](skills/papercraft/assets/gallery/motion/atlas.mp4) · [See all six transitions](skills/papercraft/references/gallery.md#10-paper-in-motion)\n\nIt teaches the method and carries the hard-won numbers from a shipped three.js pop-up game: what makes a frame read as\na photographed paper model (matte paper, every print a small layered paper collage with contrasting accents, a thin\ndark cut edge with a pale highlight on the lit side, soft shadows tinted by the world, a dense world of chunky pieces,\na tilt-shift macro lens), how to build any piece from a set of structure types you can extend (slotted crosses,\nlayered flats, folded boxes and prisms, domes, printed water, and built decks, bridges and stairs for anything walked\non), how paper moves, lives and sounds, how to build a character whose cards never cut into each other, and a\nmeasure-and-critique loop.\n\nYour prompt and your references decide the world: its palette, ground, buildings, creatures and weather. References\nare one way to set the direction: a shot of a paper model can be the look target itself, while photos, sketches or a\nmoodboard give the theme and the designs, which the agent rebuilds in paper. Everything can be made in code.\nThe gallery pairs five worlds from the source game with their prompts. Sixteen more studies range from a\nreef and a space station to a figure sheet and",
+      "score": 68,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个 AI 代理技能，能将游戏、网页和动画生成为手工制作的纸艺风格。",
+        "plain": "把这个技能封装成插件或 API，卖给需要制作独特视觉效果的独立开发者或设计师。",
+        "what": "将其封装成 npm 包或 API 接口，提供更简单的调用方式。",
+        "who": "独立游戏开发者、UI/UX 设计师、内容创作者。",
+        "how": "提供 API 订阅服务或出售插件授权。",
+        "hours": "10-15 小时",
+        "risk": "生成质量不稳定，或者用户对这种特定风格的需求量太小。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "name": "ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 2958,
+      "todayStars": null,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "openIssues": 46,
+      "sizeKb": 19878,
+      "createdAt": "2026-12-11T04:21:45Z",
+      "pushedAt": "2026-12-16T09:16:13Z",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\"><img src=\"docs/images/flash-logo.jpg\" alt=\"ACE Music v1 Flash\" width=\"160\"></p>\n<h1 align=\"center\">ACE Music V1 Flash</h1>\n<h3 align=\"center\">Loop Is All You Need for SOTA Music Generation</h3>\n<p align=\"center\">\n    <a href=\"https://acemusic.ai\"><img src=\"https://img.shields.io/badge/ACE%20Music-acemusic.ai-111111\" alt=\"ACE Music\"></a>\n    <a href=\"https://huggingface.co/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-model-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face\"></a>\n    <a href=\"https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-Space-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face Space\"></a>\n    <a href=\"https://modelscope.cn/models/acemusic/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/ModelScope-model-624AFF?logo=modelscope&logoColor=white\" alt=\"ModelScope\"></a>\n    <a href=\"https://acemusic.ai/acemusic-v1-flash/\"><img src=\"https://img.shields.io/badge/Project-page-2EA44F\" alt=\"Project page\"></a>\n    <a href=\"https://discord.gg/PeWDxrkdj7\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\"></a>\n</p>\n\nEnglish · [简体中文](docs/i18n/zh/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md)\n\n**ACE Music v1 Flash** is the edition of ACE Music v1 trained specifically for local inference; ACE Music v1 is ranked first on [AA](https://artificialanalysis.ai/music/leaderboard/vocals). Flash combines fast inference with the highest scores for song quality and prompt adherence among the open-weight models we compared on [WSB](https://huggingface.co/datasets/m-a-p/WildSongBench) and [ASB](docs/RESULTS.md#ace-song-bench-asb). It is built on [Qwen3.5 2B](https://huggingface.co/Qwen/Qwen3.5-2B-Base) modified into a [**looped transformer**](https://arxiv.org/abs/2610.23036), and it streams whole songs on your own machine faster than they play. Open so",
+      "score": 66,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一款本地运行的文本转音乐 AI 模型，能快速生成整首歌曲。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "4lwayz/portwatch-vi",
+      "owner": "4lwayz",
+      "name": "portwatch-vi",
+      "url": "https://github.com/4lwayz/portwatch-vi",
+      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
+      "stars": 9232,
+      "todayStars": 2,
+      "language": "JavaScript",
+      "license": "NONE",
+      "openIssues": 407,
+      "sizeKb": 14510,
+      "createdAt": "2026-11-21T23:16:41Z",
+      "pushedAt": "2026-12-11T19:53:09Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 60,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 3,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个实时追踪 GTA VI 在 PC 端模拟和重编译进度的网站。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "openclaw/openclaw",
+      "owner": "openclaw",
+      "name": "openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "stars": 396324,
+      "todayStars": 37,
+      "language": "TypeScript",
+      "license": "MIT",
+      "openIssues": 10684,
+      "sizeKb": 23497970,
+      "createdAt": "2025-11-24T10:16:47Z",
+      "pushedAt": "2026-12-17T02:44:25Z",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 60,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 1,
+        "可接手度": -8
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一款开源的跨平台 AI 助手，旨在帮助用户在本地执行各种任务。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}
