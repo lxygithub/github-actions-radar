@@ -312,11 +312,11 @@
     "direction": "通用工具"
   },
   "qianyiai/KuroCat": {
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "direction": "通用工具"
   },
   "baidu/Unlimited-SVG": {
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "direction": "通用工具"
   },
   "microsoft/FreeHand": {
@@ -352,15 +352,15 @@
     "direction": "通用工具"
   },
   "google/anneal": {
-    "date": "2026-12-10",
+    "date": "2026-12-18",
     "direction": "通用工具"
   },
   "51bodila/quant-trading-math": {
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "direction": "通用工具"
   },
   "51bodila/all-uncensored-ai": {
-    "date": "2026-12-11",
+    "date": "2026-12-18",
     "direction": "通用工具"
   },
   "ybblab/Jiumi": {
@@ -405,6 +405,18 @@
   },
   "ACE-Music/ACE-Music-V1-Flash": {
     "date": "2026-12-17",
+    "direction": "通用工具"
+  },
+  "QwinkleTee/fastsh": {
+    "date": "2026-12-18",
+    "direction": "通用工具"
+  },
+  "anshpay/simbox": {
+    "date": "2026-12-18",
+    "direction": "通用工具"
+  },
+  "danielwh2/ply2d": {
+    "date": "2026-12-18",
     "direction": "通用工具"
   }
 }
