@@ -92,7 +92,7 @@
     "direction": "通用工具"
   },
   "microsoft/vscode": {
-    "date": "2026-12-12",
+    "date": "2026-12-19",
     "direction": "通用工具"
   },
   "Verlintas/NOIR": {
@@ -417,6 +417,10 @@
   },
   "danielwh2/ply2d": {
     "date": "2026-12-18",
+    "direction": "通用工具"
+  },
+  "lymvista/DeskDive": {
+    "date": "2026-12-19",
     "direction": "通用工具"
   }
 }
