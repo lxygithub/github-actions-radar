@@ -17,7 +17,8 @@ const SYSTEM = `你是「GitHub 副业雷达」的中文裁判。只输出可执
 【最重要】直接给出最终结果。禁止输出分析过程、任务复述、推理步骤、思路说明或任何解释文字。不要复述本提示词。
 
 严格返回一个 JSON 数组，长度必须与输入项目数一致。不要用 markdown 代码块，数组前后不要有任何文字。
-每个元素字段：intro(一句中文说清这个项目原本是做什么的，只描述项目本身，不要写成副业建议)、plain(一句说人话讲清机会)、what(具体改哪一处)、who(卖给谁、为什么买)、how(怎么交付)、hours(预计开发时长)、risk(最大的一个风险)。
+每个元素必须包含 i 和 name 两个字段，分别等于输入项目的 i 和 name；数组顺序也必须与输入一致，不要打乱顺序。
+其余字段：intro(一句中文说清这个项目原本是做什么的，只描述项目本身，不要写成副业建议)、plain(一句说人话讲清机会)、what(具体改哪一处)、who(卖给谁、为什么买)、how(怎么交付)、hours(预计开发时长)、risk(最大的一个风险)。
 如果某个项目写不出具体的 what/who/how，这三个字段一律写「不推荐」，绝对不要编造。
 涉及破解、绕过平台限制的项目，全部字段写「不推荐」。`;
 
@@ -37,9 +38,18 @@ function fallback(r) {
   };
 }
 
+const LANDING_FIELDS = ["intro", "plain", "what", "who", "how", "hours", "risk"];
+function toLanding(o) {
+  const out = {};
+  for (const k of LANDING_FIELDS) out[k] = String(o?.[k] ?? "");
+  return out;
+}
+
 /** 从模型文本里提取 JSON 数组：容忍前后说明文字、markdown 代码块、
- *  以及数组内部/外部多余的方括号。返回 n 个落地对象，失败返回 null。 */
-export function parseArray(raw, n) {
+ *  以及数组内部/外部多余的方括号。返回 n 个落地对象，失败返回 null。
+ *  模型偶尔会把数组顺序打乱（2026-12-20 等报告出现解说串位），
+ *  因此优先按元素里的 i / name 对齐，都对不上才回退到数组位置。 */
+export function parseArray(raw, n, names = null) {
   const cleaned = String(raw ?? "").replace(/```(?:json)?/gi, "").trim();
   const starts = [];
   const ends = [];
@@ -58,15 +68,27 @@ export function parseArray(raw, n) {
     try {
       const arr = JSON.parse(c);
       if (!Array.isArray(arr) || !arr.length) continue;
-      // 少输出几个也照样用，缺的留空由页面兜底，不必整批降级
-      return Array.from({ length: n }, (_, i) => {
-        const o = arr[i] ?? {};
-        return {
-          intro: String(o.intro ?? ""), plain: String(o.plain ?? ""),
-          what: String(o.what ?? ""), who: String(o.who ?? ""),
-          how: String(o.how ?? ""), hours: String(o.hours ?? ""), risk: String(o.risk ?? ""),
-        };
-      });
+
+      const out = Array.from({ length: n }, () => null);
+      let matched = 0;
+      // 1) 按 i 字段对齐
+      for (const o of arr) {
+        if (!o || typeof o !== "object") continue;
+        const k = Number(o.i);
+        if (Number.isInteger(k) && k >= 0 && k < n && !out[k]) { out[k] = o; matched++; }
+      }
+      // 2) 没有 i 时按 name 对齐
+      if (!matched && Array.isArray(names)) {
+        for (const o of arr) {
+          if (!o || typeof o !== "object") continue;
+          const idx = names.indexOf(String(o.name ?? ""));
+          if (idx >= 0 && !out[idx]) { out[idx] = o; matched++; }
+        }
+      }
+      // 3) 都对不上：回退到数组位置（兼容旧格式输出）
+      if (!matched) arr.forEach((o, pos) => { if (pos < n) out[pos] = o; });
+
+      return out.map((o) => toLanding(o));
     } catch { /* 试下一个候选片段 */ }
   }
   return null;
@@ -192,9 +214,22 @@ export async function enrich(picks, cfg = {}) {
 
   try {
     const raw = await callModel(accountId, apiToken, model, messages);
-    const parsed = parseArray(raw, picks.length);
+    const parsed = parseArray(raw, picks.length, picks.map((r) => r.fullName));
     if (!parsed) throw new Error(`模型输出不是合法 JSON 数组: ${raw.slice(0, 200)}`);
-    return { landings: parsed, aiUsed: true, model, error: null };
+    // 缺项/空字段用兜底文案补齐，避免出现整条空解说
+    const landings = parsed.map((x, i) => {
+      const fb = fallbacks[i];
+      return {
+        intro: x.intro || fb.intro,
+        plain: x.plain || fb.plain,
+        what: x.what || fb.what,
+        who: x.who || fb.who,
+        how: x.how || fb.how,
+        hours: x.hours || fb.hours,
+        risk: x.risk || fb.risk,
+      };
+    });
+    return { landings, aiUsed: true, model, error: null };
   } catch (e) {
     console.warn("Workers AI 调用失败，降级模板文案:", String(e));
     return { landings: fallbacks, aiUsed: false, model, error: String(e) };
