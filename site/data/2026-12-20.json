@@ -525,13 +525,13 @@
       },
       "direction": "通用工具",
       "landing": {
-        "intro": "一个用于制作像素艺术游戏和动画的 AI Agent Skill。",
-        "plain": "为创作者提供自动化像素艺术生成和游戏制作服务。",
-        "what": "将其作为插件集成到 AI 工作流中，提供特定像素风格。",
-        "who": "独立游戏开发者、像素艺术爱好者。",
-        "how": "插件或 API 服务。",
-        "hours": "50",
-        "risk": "依赖外部 AI 模型"
+        "intro": "在 Windows 上运行带图形加速的 macOS 虚拟机工具。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
       },
       "revisit": false
     },
@@ -566,13 +566,13 @@
       },
       "direction": "通用工具",
       "landing": {
-        "intro": "一个原生 YouTube 客户端，内置广告拦截器和社区功能。",
-        "plain": "为 YouTube 用户创建一个无广告、无追踪的替代客户端。",
-        "what": "添加更多社区功能（如视频下载、自定义主题）。",
-        "who": "YouTube 用户、广告拦截器。",
-        "how": "应用商店分发，开源免费。",
-        "hours": "100",
-        "risk": "YouTube API 限制，法律诉讼"
+        "intro": "一个用于制作像素艺术游戏和动画的 AI Agent Skill。",
+        "plain": "为创作者提供自动化像素艺术生成和游戏制作服务。",
+        "what": "将其作为插件集成到 AI 工作流中，提供特定像素风格。",
+        "who": "独立游戏开发者、像素艺术爱好者。",
+        "how": "插件或 API 服务。",
+        "hours": "50",
+        "risk": "依赖外部 AI 模型"
       },
       "revisit": false
     },
@@ -617,13 +617,13 @@
       },
       "direction": "通用工具",
       "landing": {
-        "intro": "在 Windows 上运行带图形加速的 macOS 虚拟机工具。",
-        "plain": "不推荐",
-        "what": "不推荐",
-        "who": "不推荐",
-        "how": "不推荐",
-        "hours": "不推荐",
-        "risk": "不推荐"
+        "intro": "一个原生 YouTube 客户端，内置广告拦截器和社区功能。",
+        "plain": "为 YouTube 用户创建一个无广告、无追踪的替代客户端。",
+        "what": "添加更多社区功能（如视频下载、自定义主题）。",
+        "who": "YouTube 用户、广告拦截器。",
+        "how": "应用商店分发，开源免费。",
+        "hours": "100",
+        "risk": "YouTube API 限制，法律诉讼"
       },
       "revisit": false
     }
