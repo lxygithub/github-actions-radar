@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T01:31:09.966Z",
+  "generatedAt": "2026-12-21T04:01:44.964Z",
   "scanned": 80,
   "rejected": [
     {
@@ -401,8 +401,8 @@
       "name": "clipy",
       "url": "https://github.com/clipy-recorder/clipy",
       "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
-      "stars": 4361,
-      "todayStars": 97,
+      "stars": 4363,
+      "todayStars": 2,
       "language": "Rust",
       "license": "Apache-2.0",
       "openIssues": 121,
@@ -447,13 +447,13 @@
       },
       "direction": "通用工具",
       "landing": {
-        "intro": "一个开源的 AI 原生屏幕录制工具，能自动生成视频的转录文本、关键帧截图和摘要。",
-        "plain": "将其做成付费插件或 SaaS，帮助开发者自动总结代码讲解视频，节省人工看视频的时间。",
-        "what": "开发一个付费桌面客户端或 Web 端，增加团队协作、高级 AI 模型切换和视频云存储功能。",
-        "who": "需要频繁观看教学视频或代码讲解的开发者，以及内容创作者。",
-        "how": "开发 Rust 桌面应用或 Web 应用，对接 OpenAI/Claude API，提供订阅制收费。",
-        "hours": "60",
-        "risk": "隐私泄露风险（录制内容可能包含敏感代码或信息）"
+        "intro": "一个开源的 AI 原生屏幕录制工具，能为 AI 代理提供屏幕视频的转录、关键片段提取和截图。",
+        "plain": "把屏幕录制变成 AI 能直接读懂的“视频文档”，帮开发者省去手动写文档的时间。",
+        "what": "开发 SaaS 版本或添加付费的高级 AI 分析功能（如自动生成操作手册、智能搜索视频片段）。",
+        "who": "需要频繁演示操作流程的开发者、远程团队及 QA 测试人员。",
+        "how": "开源核心，通过订阅制提供云端存储、更精准的 AI 语音转文字及自动摘要服务。",
+        "hours": "30",
+        "risk": "维护开源代码库的负担及同类竞品的竞争。"
       },
       "revisit": false
     },
@@ -463,8 +463,8 @@
       "name": "mcpfs",
       "url": "https://github.com/openai/mcpfs",
       "description": "MCP Filesystem Tools",
-      "stars": 4148,
-      "todayStars": 34,
+      "stars": 4149,
+      "todayStars": 1,
       "language": "Rust",
       "license": "Apache-2.0",
       "openIssues": 68,
@@ -488,13 +488,13 @@
       },
       "direction": "通用工具",
       "landing": {
-        "intro": "一个将 MCP 服务器映射为本地只读文件系统的工具，方便 AI 代理直接像操作文件一样调用工具。",
-        "plain": "将其做成开箱即用的 CLI 工具，降低开发者配置 MCP 服务器的门槛，按使用量收费。",
-        "what": "优化 FUSE 挂载的稳定性，增加更友好的安装向导和配置管理界面。",
-        "who": "正在构建 AI 代理或自动化工作流的开发者。",
-        "how": "维护开源项目，提供付费的 Docker 镜像或企业级支持服务。",
-        "hours": "30",
-        "risk": "系统稳定性风险（文件系统挂载失败可能导致系统卡顿或崩溃）"
+        "intro": "一个将 MCP 服务器暴露为只读文件系统的开发者演示工具。",
+        "plain": "让 AI 能像读文件一样读取 MCP 服务器的内容，但目前仅限开发者测试。",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
       },
       "revisit": false
     }
