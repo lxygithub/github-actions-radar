@@ -1,0 +1,795 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:29:30.992Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "google/anneal",
+      "url": "https://github.com/google/anneal",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 52 未达 60 线"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 48 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reason": "分数 33 未达 60 线"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "reason": "分数 32 未达 60 线"
+    },
+    {
+      "name": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 17 未达 60 线"
+    },
+    {
+      "name": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "name": "freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 38749,
+      "todayStars": 2186,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 2342,
+      "sizeKb": 14929,
+      "createdAt": "2026-12-15T00:03:35Z",
+      "pushedAt": "2026-12-21T03:58:22Z",
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "screen-agent",
+        "skydive-alternative",
+        "swift",
+        "swiftui",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/freefall-logo-dark.png\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/freefall-logo-light.png\">\n    <img src=\"assets/freefall-logo-light.png\" alt=\"Freefall\" width=\"320\">\n  </picture>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml\"><img src=\"https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-blue\" alt=\"License: MIT\"></a>\n  <img src=\"https://img.shields.io/badge/macOS-14%2B-black?logo=apple\" alt=\"macOS 14 or later\">\n  <img src=\"https://img.shields.io/badge/Windows-preview-0078D4\" alt=\"Windows preview\">\n  <img src=\"https://img.shields.io/badge/Linux-preview-555555\" alt=\"Linux preview\">\n</p>\n\n<p align=\"center\"><b>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.</b></p>\n\n<p align=\"center\">\n  <img src=\"assets/freefall-hook-talk-small.gif\" alt=\"Freefall in motion: you say what you want, and the Freefall companion flies to the right spot on screen and does it.\" width=\"420\">\n</p>\n\nFreefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI, Anthropic, Google Gemini, OpenRouter or a model running on your own machine. It streams your screen and your voice, starts acting while you are still talking, and hands quick judgments to a fast decision model so the big model only plans.\n\n## Install\n\nVersion 0.3.0 (17 Dec 2026) ships for Mac, Windows and Linux. Mac: macOS 14 or later on Apple silicon; Intel Macs are not supported ([see below](#intel-mac)). Windows and Linux are in preview: a Windows MSI (not signed yet) and a Linux AppImage are on the [releases page](https://github.com/walidboulanouar/freefall/releases/latest).\n\n<p>\n  <a href=\"https://github.com/walidboulanouar/freefall/releases/latest/download/Freefal",
+      "score": 82,
+      "grade": "A",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个开源的 macOS 桌面自动化代理，支持语音交互和屏幕控制。",
+        "plain": "搭建一个类似 Skydive 的桌面自动化工具，帮用户自动操作电脑。",
+        "what": "开发一个桌面自动化代理，集成语音控制和屏幕操作功能。",
+        "who": "需要自动化办公、测试软件或进行多任务处理的开发者/企业。",
+        "how": "基于现有开源代码进行二次开发，提供定制化功能或企业版服务。",
+        "hours": "40",
+        "risk": "技术门槛高，维护成本大，或被大厂收购/限制。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "Bndrwe/bob",
+      "owner": "Bndrwe",
+      "name": "bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "stars": 2856,
+      "todayStars": null,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 59,
+      "sizeKb": 31767,
+      "createdAt": "2026-12-18T20:56:48Z",
+      "pushedAt": "2026-12-21T20:33:15Z",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# Bob\n\n**A 3D modeling, lighting and rendering engine for AI agents.** One 1.11 MB file, no dependencies.\n\n> **Bob is built for AI agents.** You tell your agent what you want; it writes a short Bob script,\n> reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.\n> To edit by hand, open Bob's files in Blender or any 3D tool.\n\n**[Download the latest release](https://github.com/bndrwe/bob/releases/latest)** or [install in one\nline](#how-to-use-it). If you want to support future work on Bob,\n[buy me a coffee](https://buymeacoffee.com/bndrw88). Setup and capability questions: [FAQ](docs/FAQ.md).\n\n- **Small:** one static binary of 1,105,600 bytes, no dependencies.\n- **Fast:** on Bob's 31-part benchmark set, up to 422x faster than Blender (194x on average) and\n  up to 2.7x faster than Sculta (1.9x on average) ([numbers and limits](#benchmarks)). Many cuts\n  on one big part stay fast: a 384x192 sphere with 268 overlapping crater cuts builds in about 2 s,\n  every part watertight.\n- **Photoreal:** a CPU path tracer with HDRI and physical skies, real metals, glass, subsurface\n  scattering, photo textures, depth of field and lens effects.\n- **Made for agents:** the core language fits on one screen (`bob spec`, about 1,000 tokens), and\n  every part comes back with compact checks an agent can read (closed solid, holes, volume, size,\n  parts that almost touch), so it can see and fix its own mistakes. Errors give the line, the\n  column and the fix, and `--preview` checks a scene without a full render. Batch runs build many models or variants in one call; through MCP, 20 variants of one\n  part cost about 70% fewer tokens per model than 20 separate calls. Works from the shell or as an\n  [MCP server](tools/mcp/README.md).\n\n![Bob against Sculta and Blender](bench/results/figures/summary.png)\n\n## How to use it\n\nYou don't need to learn Bob. Your agent does.\n\n**1. Install it.** Paste this to your coding agent (Claude Code, Codex, Cursor, or any ",
+      "score": 79,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个专为 AI 代理设计的超轻量级 3D 建模、光照和渲染引擎。",
+        "plain": "做一个轻量级的 3D 渲染工具，让 AI 能快速生成 3D 模型。",
+        "what": "开发一个轻量级 3D 渲染引擎，用于 AI 生成模型和场景。",
+        "who": "需要快速生成 3D 资产的游戏开发者或 AI 艺术创作者。",
+        "how": "提供基于云的 API 服务或桌面端工具。",
+        "hours": "60",
+        "risk": "市场需求小众，竞争激烈。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "codeWithNitish01/OpenUltron",
+      "owner": "codeWithNitish01",
+      "name": "OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
+      "stars": 2732,
+      "todayStars": null,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "openIssues": 40,
+      "sizeKb": 91654,
+      "createdAt": "2026-11-28T06:10:41Z",
+      "pushedAt": "2026-12-22T03:22:02Z",
+      "topics": [
+        "ai-assistant",
+        "jarvis",
+        "llm",
+        "local-first",
+        "nemotron",
+        "ollama",
+        "openjarvis",
+        "openrouter",
+        "privacy",
+        "python",
+        "react",
+        "speech-recognition",
+        "ultron",
+        "voice-assistant",
+        "wake-word",
+        "whisper",
+        "windows"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<div align=\"center\">\n\n<img src=\"assets/ultron-banner.png\" alt=\"Open Ultron: the glowing red neural orb next to the word ULTRON\" width=\"820\">\n\n# Talk to your PC. It answers. Then it does the work.\n\n### One free, open-source Windows app: a full voice assistant **and** Pilot, an AI that drives your PC by voice. A free alternative to OpenAI's Skydive.\n\n| 🎙️ **Ask it anything** | 🖱️ **Let it take the mouse** |\n| :---: | :---: |\n| <img src=\"assets/ultron-demo.gif\" alt=\"The Ultron neural orb reacting to the wake word, listening, thinking and speaking\" width=\"400\"> | <img src=\"assets/pilot-demo.gif\" alt=\"Pilot mode: an AI cursor clicks Calculator's buttons by itself and gets 42, then 56\" width=\"400\"> |\n| *\"Ultron, what's the weather, and when's my first meeting?\"*<br>A spoken answer in a second or two. | *\"Ultron, pilot mode. Add 12 and 30.\"* Then: *\"Now multiply 7 by 8.\"*<br>An AI cursor clicks it all. Nobody touches the mouse. |\n\n**One repo. $0. Windows 10/11. With Voice ID, it answers to you, not the TV.**\n\n[![Stars](https://img.shields.io/github/stars/codeWithNitish01/OpenUltron?style=social)](https://github.com/codeWithNitish01/OpenUltron/stargazers)\n[![License](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)\n[![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6)](#quick-start)\n[![Price](https://img.shields.io/badge/price-%240-brightgreen)](#is-it-really-free)\n[![Local-first](https://img.shields.io/badge/servers-127.0.0.1%20only-red)](#privacy)\n\n**[⚡ Quick start](#quick-start)** · [What you can say](#what-you-can-say) · [vs. Skydive](#pilot-vs-openai-skydive) · [All features](#everything-it-does) · [Privacy](#privacy)\n\n</div>\n\n---\n\n## What you can say\n\nWake it with **\"Ultron\"**. Ask, and it answers out loud. Say **\"pilot mode\"**, and it takes the mouse.\n\n| You say | What happens |\n|---|---|\n| 🌦️ *\"Ultron, what's the weather, and when's my first meeting?\"* | Answers out loud from your Google Calendar and the forecast. |\n| ⏰ *\"Ultron",
+      "score": 75,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个开源的 Windows 语音 AI 助手，支持本地唤醒词和远程大模型调用。",
+        "plain": "做一个私人语音助手，帮用户控制电脑并回答问题。",
+        "what": "开发一个基于语音的桌面控制助手，集成大模型接口。",
+        "who": "追求隐私、喜欢语音交互的用户。",
+        "how": "开发桌面应用，整合语音识别和模型调用。",
+        "hours": "50",
+        "risk": "语音识别准确率问题，或 API 成本/限制。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "name": "f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 11245,
+      "todayStars": 206,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 9,
+      "sizeKb": 3857,
+      "createdAt": "2026-11-26T17:53:07Z",
+      "pushedAt": "2026-12-22T00:02:11Z",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# f*ck_data_brokers.py\n\n🌐 **[Language guides](https://github.com/gary23w/f-ck_data_brokers/wiki/Language-guides)**　[English](#use-it-without-ai) · [简体中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Simplified) · [繁體中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Traditional) · [Português](https://github.com/gary23w/f-ck_data_brokers/wiki/Portuguese) · [Español](https://github.com/gary23w/f-ck_data_brokers/wiki/Spanish) · [Français](https://github.com/gary23w/f-ck_data_brokers/wiki/French)\n\n**[Opt out of all eligible brokers where you live](#opt-out-of-all-eligible-brokers)** · [Coverage by location](docs/batch-coverage.md) · [Broker-by-broker sources](docs/batch-sources.csv)\n\n[![Tests](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg)](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml)\n[![Stars](https://img.shields.io/github/stars/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/stargazers)\n[![Forks](https://img.shields.io/github/forks/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/forks)\n[![License](https://img.shields.io/github/license/gary23w/f-ck_data_brokers)](LICENSE)\n[![Last commit](https://img.shields.io/github/last-commit/gary23w/f-ck_data_brokers)](https://github.com/gary23w/f-ck_data_brokers/commits/main)\n\n[Official website](https://databrokers.dev/)\n\n[![Join the Agent Garrett Discord](https://img.shields.io/badge/Discord-Join%20Agent%20Garrett-5865F2?logo=discord&logoColor=white)](https://agent.garrettstimpson.ca/discord)\n\nAre you a data broker? [Read this](https://garrettstimpson.ca/posts/2026/12/18/dear-data-brokers/)\n\n> **Free and open source, for anyone to use. By using it you accept the [policy](policy.md):** you send the letters and you are responsible for them. The people who make this tool are not responsible for how anyone uses it.\n\nI remove people's data from data brokers. It is one of my ",
+      "score": 71,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个自动向数据经纪商发送退订请求的 Python 脚本。",
+        "plain": "帮用户自动清理个人信息，防止被数据经纪商骚扰。",
+        "what": "提供数据清理服务或订阅制工具。",
+        "who": "关注隐私、讨厌垃圾邮件的用户。",
+        "how": "售卖 SaaS 订阅或提供人工协助服务。",
+        "hours": "20",
+        "risk": "法律合规性，或数据经纪商更新规则导致脚本失效。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "ibelick/skills",
+      "owner": "ibelick",
+      "name": "skills",
+      "url": "https://github.com/ibelick/skills",
+      "description": "Making things with agents.",
+      "stars": 3689,
+      "todayStars": 151,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 2,
+      "sizeKb": 367,
+      "createdAt": "2026-11-30T08:15:42Z",
+      "pushedAt": "2026-12-21T10:58:07Z",
+      "topics": [
+        "skills"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "![Skills](assets/cover.png)\n\n# Skills\n\nMaking things with agents.\n\nBrowse them on [UI Skills](https://www.ui-skills.com/skills/ibelick).\n\n## Install\n\n```sh\nnpx skills add ibelick/skills\n```\n\nFrom a local checkout, run `npx skills add .` in the repo root.\n\n## Skills\n\n- [find-references](skills/find-references/SKILL.md) — Search references for an image, site or brief, each linked to its source, on a canvas.\n- [refine-taste](skills/refine-taste/SKILL.md) — Bring a taste canvas closer to the original, one version at a time, on its own or from your comments. Needs extract-taste.\n- [extract-taste](skills/extract-taste/SKILL.md) — Turn a site, image or video into a canvas of its taste: palette, fonts, type and key elements, rebuilt in real code.\n- [session-reels](skills/session-reels/SKILL.md) — Turn past coding-agent sessions into a swipeable feed of short reels.\n- [filming-software](skills/filming-software/SKILL.md) — Make product films with camera moves, hard cuts, and frame-by-frame rendering.\n- [photographing-software](skills/photographing-software/SKILL.md) — Make photographic images of software on realistic device screens.\n- [device-frames](skills/device-frames/SKILL.md) — Frame screenshots, videos, and live mockups in device hardware.\n- [create-canvas](skills/create-canvas/SKILL.md) — Build a freeform canvas to explore and compare ideas.\n- [component-canvas](skills/component-canvas/SKILL.md) — Explore live UI components and their variants in a pan-and-zoom canvas.\n- [create-design-md](skills/create-design-md/SKILL.md) — Document an existing product’s design tokens and conventions in `DESIGN.md`.\n- [improve-ui](skills/improve-ui/SKILL.md) — Audit a product surface and write implementation plans for verified UI issues.\n- [ui-skills-root](skills/ui-skills-root/SKILL.md) — Find the smallest useful set of UI skills for a task.\n- [baseline-ui](skills/baseline-ui/SKILL.md) — Clean up spacing, hierarchy, typography, and layout.\n- [fixing-accessibility](skills/fixing-access",
+      "score": 71,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个用于 AI 代理的技能库，包含各种自动化任务脚本。",
+        "plain": "做一个技能市场，让用户可以买卖 AI 代理的技能。",
+        "what": "开发一个技能市场或技能编辑器。",
+        "who": "AI 开发者和使用 AI 的用户。",
+        "how": "构建一个平台，允许用户上传和下载技能。",
+        "hours": "80",
+        "risk": "流量获取难，生态系统难以建立。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "DeadInternetStudios/100x-engineer-skill",
+      "owner": "DeadInternetStudios",
+      "name": "100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 8825,
+      "todayStars": 394,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 2,
+      "sizeKb": 15133,
+      "createdAt": "2026-11-23T11:06:07Z",
+      "pushedAt": "2026-12-21T23:40:08Z",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-coding-agent",
+        "ai-skills",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex-cli",
+        "codex-skill",
+        "cursor-ai",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "openai-codex",
+        "property-based-testing",
+        "skill-library",
+        "verification",
+        "windsurf"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<!-- Built with github-readmes. The pictures are generated files, edit the spec and build again. -->\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-reduced-motion: reduce) and (min-width: 760px)\" srcset=\"docs/img/readme/100x.lg.still.svg\">\n    <source media=\"(prefers-reduced-motion: reduce)\" srcset=\"docs/img/readme/100x.sm.still.svg\">\n    <source media=\"(min-width: 760px)\" srcset=\"docs/img/readme/100x.lg.svg\">\n    <img src=\"docs/img/readme/100x.sm.svg\" alt=\"100x Engineer Skill. Formal verification for coding agents. 18 months of R&amp;D at Cursor/SpaceXSI. The Guy Fawkes mask above a blue city at night.\">\n  </picture>\n</p>\n\n<div align=\"center\">\n\n# 100x ENGINEER SKILL\n\n<p align=\"center\">\n<a href=\"https://github.com/DeadInternetStudios/100x-engineer-skill/releases\" title=\"release: 0.1.9 · beta\"><picture><source media=\"(min-width: 1100px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/release.svg?row=lg\"><source media=\"(max-width: 359px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/release.svg?row=xs\"><source media=\"(min-width: 0px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/release.svg?row=sm\"><img src=\"docs/img/badges/release.svg\" alt=\"release: 0.1.9 · beta\"></picture></a>\n<a href=\"https://nodejs.org/\" title=\"node: ≥ 22\"><picture><source media=\"(min-width: 1100px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/node.svg?row=lg\"><source media=\"(max-width: 359px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/node.svg?row=xs\"><source media=\"(min-width: 0px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/node.svg?row=sm\"><img src=\"docs/img/badges/node.svg\" alt=\"node: ≥ 22\"></picture></a>\n<a href=\"LICENSE\" title=\"license: MIT\"><picture><source media=\"(min-width: 1100px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/license.svg?row=lg\"><source media=\"(max-width: 359px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/license.svg?row=xs\"><source ",
+      "score": 68,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个将提示词转化为生产级代码的 AI 代理技能。",
+        "plain": "做一个 AI 编程插件，提高代码质量和开发效率。",
+        "what": "开发一个代码审查和生成插件，集成到主流编辑器中。",
+        "who": "专业开发者，追求代码质量的团队。",
+        "how": "开发 VS Code 插件或 Claude 插件。",
+        "hours": "40",
+        "risk": "代码质量不可控，或被大模型厂商直接集成。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "sai2fast/zword",
+      "owner": "sai2fast",
+      "name": "zword",
+      "url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": 4861,
+      "todayStars": 259,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "openIssues": 41,
+      "sizeKb": 40054,
+      "createdAt": "2026-12-07T06:58:03Z",
+      "pushedAt": "2026-12-22T01:24:34Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <img src=\"docs/assets/zword-banner.png\" alt=\"Zword\" width=\"560\">\n</p>\n\n<p align=\"center\">\n  <strong>The reverse engineering engine built for AI agents.</strong><br>\n  Decompile whole binaries in seconds. Every answer is backed by the original bytes.\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img alt=\"License: Apache 2.0\" src=\"https://img.shields.io/badge/license-Apache%202.0-blue\"></a>\n  <img alt=\"Written in Rust\" src=\"https://img.shields.io/badge/written%20in-Rust-orange\">\n  <img alt=\"MCP server\" src=\"https://img.shields.io/badge/MCP-native-black\">\n  <img alt=\"Platforms\" src=\"https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey\">\n</p>\n\n<p align=\"center\">\n  <a href=\"#quick-start\">Quick start</a> ·\n  <a href=\"#desktop-preview\">Desktop preview</a> ·\n  <a href=\"#use-it-from-your-agent\">Agents</a> ·\n  <a href=\"#use-it-from-the-terminal\">Terminal</a> ·\n  <a href=\"#what-it-reads\">Formats</a> ·\n  <a href=\"#benchmarks\">Benchmarks</a> ·\n  <a href=\"#documentation\">Docs</a>\n</p>\n\n---\n\nZword reads executables, libraries, firmware and app packages. It finds their functions, follows every reference and decompiles machine code to clean, typed C. Point your agent at a binary and ask what it does. You get the function, its callers, its pseudocode and the evidence behind each answer, all in one call.\n\nThe engine ships with `zword` for the terminal and scripts, and `zword-mcp`, an MCP server that many agents can share at once. The optional [desktop preview](#desktop-preview) uses the same server.\n\n## Why Zword\n\n**⚡ Whole-binary speed.** Zword decompiles every function in a 13,000-function binary in under 8 seconds. Across five real-world binaries it turned 34,063 functions into pseudocode in 23 seconds, and not one failed.\n\n**🧠 Built for agents from day one.** MCP is native here, not bolted on. Agents get one-call tools for find, decompile, callers, strings and diffs. Answers are compact and come back in pages, so even huge func",
+      "score": 67,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个专为 AI 代理设计的二进制文件反编译引擎。",
+        "plain": "做一个反编译工具，让 AI 能分析软件代码。",
+        "what": "开发二进制分析工具。",
+        "who": "安全研究员，逆向工程师。",
+        "how": "提供工具或服务。",
+        "hours": "100",
+        "risk": "法律风险（逆向工程），技术难度极高。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "anomalyco/blood",
+      "owner": "anomalyco",
+      "name": "blood",
+      "url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "stars": 2796,
+      "todayStars": 69,
+      "language": "Unknown",
+      "license": "MIT",
+      "openIssues": 17,
+      "sizeKb": 4,
+      "createdAt": "2026-12-12T01:26:58Z",
+      "pushedAt": "2026-12-13T22:36:04Z",
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 63,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 8,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": -6
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个零不安全代码、具有类型效应和值语义的系统编程语言。",
+        "plain": "做一个更安全的系统编程语言，吸引对安全有要求的开发者。",
+        "what": "开发语言编译器或运行时。",
+        "who": "对安全性要求极高的底层开发者。",
+        "how": "开发语言生态。",
+        "hours": "200",
+        "risk": "语言生态难以建立，市场极小。"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}
