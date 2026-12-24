@@ -84,7 +84,7 @@
     "direction": "通用工具"
   },
   "openclaw/openclaw": {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "direction": "通用工具"
   },
   "NousResearch/hermes-agent": {
@@ -384,7 +384,7 @@
     "direction": "通用工具"
   },
   "saadkamal/opensky": {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "direction": "通用工具"
   },
   "onekb/OpenUU": {
@@ -392,11 +392,11 @@
     "direction": "通用工具"
   },
   "rokartur/rscode": {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "direction": "通用工具"
   },
   "ACE-Music/ACE-Music-V1-Flash": {
-    "date": "2026-12-17",
+    "date": "2026-12-24",
     "direction": "通用工具"
   },
   "QwinkleTee/fastsh": {
@@ -449,6 +449,10 @@
   },
   "anthropics/rattle": {
     "date": "2026-12-23",
+    "direction": "通用工具"
+  },
+  "cloudspannerecosystem/spannercg": {
+    "date": "2026-12-24",
     "direction": "通用工具"
   }
 }

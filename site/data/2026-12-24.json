@@ -1,0 +1,635 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T02:53:48.901Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "google/anneal",
+      "url": "https://github.com/google/anneal",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 52 未达 60 线"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reason": "分数 43 未达 60 线"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "reason": "分数 32 未达 60 线"
+    },
+    {
+      "name": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 17 未达 60 线"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "baidu/Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "cloudspannerecosystem/spannercg",
+      "owner": "cloudspannerecosystem",
+      "name": "spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "stars": 3234,
+      "todayStars": null,
+      "language": "TypeScript",
+      "license": "MIT",
+      "openIssues": 43,
+      "sizeKb": 12130,
+      "createdAt": "2026-11-30T18:29:29Z",
+      "pushedAt": "2026-12-23T23:48:36Z",
+      "topics": [
+        "code-graph",
+        "code-graphs",
+        "spanner-graph"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "# SpannerCG\n\n**One shared code graph for your whole team, served from Google Cloud Spanner.** The platform team indexes each repo once and publishes its graph to a shared Spanner instance. Every engineer's AI agent then reads that same graph: no local indexing, no per-repo setup. Ask how something works and get the exact source, the call paths, and the blast radius in one call, for repos you cloned and repos you never did. Local deployment on a single machine is also supported via [Spanner Omni](#run-locally-with-spanner-omni-instead-of-cloud-spanner).\n\n<img src=\"https://raw.githubusercontent.com/cloudspannerecosystem/spannercg/main/assets/dashboard-repo-details.png\" alt=\"SpannerCG dashboard showing every repo on the shared instance, with one repo's details expanded\" width=\"900\" />\n\n## Table of contents\n\n- [The two roles](#the-two-roles)\n- [Get started](#get-started)\n  - [Ask your coding agent to set up SpannerCG](#ask-your-coding-agent-to-set-up-spannercg)\n  - [Install as an agent plugin (recommended for engineers)](#install-as-an-agent-plugin-recommended-for-engineers)\n  - [Install the CLI (platform team and other coding agents)](#install-the-cli-platform-team-and-other-coding-agents)\n  - [Connect as an individual engineer](#connect-as-an-individual-engineer)\n  - [Onboard repos as the platform team](#onboard-repos-as-the-platform-team)\n  - [Configure your agents](#configure-your-agents)\n  - [Run locally with Spanner Omni instead of Cloud Spanner](#run-locally-with-spanner-omni-instead-of-cloud-spanner)\n- [Documentation](#documentation)\n- [Language support](#language-support)\n- [License](#license)\n\n## The two roles\n\nSpannerCG serves one shared code graph to a whole team. Which commands you run depends on which side of that graph you're on:\n\n| | Platform team: runs the graph | Individual engineer: uses the graph |\n|---|---|---|\n| **Goal** | Onboard repos and keep their graphs fresh on the shared instance. | Get accurate answers in your agent about any onboarded repo",
+      "score": 78,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "为团队提供一个通过 Google Cloud Spanner 共享的企业级代码图谱，供 AI 代理读取。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "saadkamal/opensky",
+      "owner": "saadkamal",
+      "name": "opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "stars": 7886,
+      "todayStars": 400,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 54,
+      "sizeKb": 96726,
+      "createdAt": "2026-12-14T22:23:08Z",
+      "pushedAt": "2026-12-24T01:45:38Z",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/\"><img src=\"docs/social.png\" width=\"600\" alt=\"Opensky — Your computer, by voice. Open source. Use your ChatGPT plan, your own key or local AI.\"></a>\n</p>\n\n# The best open-source alternative to OpenAI Skydive\n\n**Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Sign in with ChatGPT, use your own API key, or [keep everything on your computer](docs/local.md). Voice works as soon as you install it on Mac and Windows.\n\n**[Download Opensky](#download)** · [33-second demo](https://saadkamal.github.io/opensky/#demo) · [Quick start](#quick-start) · [Compare with Skydive](#opensky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)\n\n**📣 [Thank you, and where I want to take Opensky](ANNOUNCEMENT.md).** A note from Saad to everyone who’s using Opensky or helping to build it.\n\n[Community discussions](https://github.com/saadkamal/opensky/discussions) · [Roadmap and where to help](ROADMAP.md) · [Product guide](PRODUCT.md) · [Every screen](design/SCREENS.md) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [How decisions are made](GOVERNANCE.md)\n\n<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/#demo\"><img src=\"docs/demo/opensky.gif\" width=\"640\" alt=\"Asked to pull up reviews for a pink camera, Opensky opens the review and spots that it covers the white version.\"></a>\n</p>\n\n**“Can you pull up the reviews?”** I was shopping for a pink camera. Opensky found the only review and pointed out that it was for the white version. [How I recorded it](#shopping-by-voice).\n\n<p align=\"center\">\n  <a href=\"https://github.com/saadkamal/opensky/actions/workflows/ci.yml\"><img alt=\"Build and test\" src=\"https://github.com/saadkamal/opensky/actions/workflows/ci.yml/badge.svg\"></a>\n  <a href=\"https://github.com/saadkamal/ope",
+      "score": 75,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个开源 AI 桌面代理，允许通过语音或文本控制电脑。",
+        "plain": "卖“电脑控制”服务或代理订阅。",
+        "what": "开发高级自动化插件或企业级桌面控制 SaaS。",
+        "who": "需要自动化办公任务的 IT 管理员或个人。",
+        "how": "提供基于订阅的自动化脚本或代理托管服务。",
+        "hours": "200",
+        "risk": "用户隐私担忧或平台封禁"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "rokartur/rscode",
+      "owner": "rokartur",
+      "name": "rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "stars": 15505,
+      "todayStars": 506,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "openIssues": 407,
+      "sizeKb": 1352358,
+      "createdAt": "2026-11-25T10:08:13Z",
+      "pushedAt": "2026-12-24T01:59:59Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<h1 align=\"center\">\n  <img src=\"port/assets/readme-banner.png\" alt=\"RSCode — Visual Studio Code, rebuilt in Rust\" width=\"100%\">\n</h1>\n\n<p align=\"center\">\n  <a href=\"#download\"><b>Download</b></a>\n  &nbsp;·&nbsp;\n  <a href=\"#benchmark\">Benchmark</a>\n  &nbsp;·&nbsp;\n  <a href=\"#coverage\">Coverage</a>\n  &nbsp;·&nbsp;\n  <a href=\"#translation\">Translation</a>\n  &nbsp;·&nbsp;\n  <a href=\"#cost\"><b>Cost</b></a>\n  &nbsp;·&nbsp;\n  <a href=\"#build\">Build</a>\n  &nbsp;·&nbsp;\n  <a href=\"#sponsor-rscode\"><b>Sponsor RSCode</b></a>\n</p>\n\n<p align=\"center\">\n  Use your VS Code settings, shortcuts and extensions on macOS, Linux and Windows.\n</p>\n\n## Benchmark\n\n[Compare RSCode with VS Code and Zed in the latest release notes](https://github.com/rokartur/rscode/releases/latest).\n\n![RSCode editing its own Rust source in the Dark Modern theme](port/assets/readme-editor.png)\n\n## Sponsor RSCode\n\nDoes your team use RSCode or build extensions for VS Code? [Sponsor RSCode on GitHub](https://github.com/sponsors/rokartur) to help test extensions, catch performance regressions and ship releases for macOS, Linux and Windows.\n\nGitHub recorded over 27,000 downloads of [RSCode 1.151.0.4 packages](https://github.com/rokartur/rscode/releases/tag/v1.151.0.4), including updates. You can follow the work in the [compatibility ledger](port/ledger.md) and [release notes](https://github.com/rokartur/rscode/releases/latest).\n\n[Compare monthly sponsorships](https://rscode.app/sponsors/) · [Individual ($10)](https://github.com/sponsors/rokartur/sponsorships?tier_id=186546) supports testing and packaging. [Team ($100)](https://github.com/sponsors/rokartur/sponsorships?tier_id=700038) includes a linked team name here. [Company ($500)](https://github.com/sponsors/rokartur/sponsorships?tier_id=700039) includes a linked logo here.\n\n[Contact me on LinkedIn](https://linkedin.com/in/rokartur/en) to discuss a sponsorship or share your company URL and logo.\n\n### CodeRabbit Review Sponsor\n\n<a href=\"https://www.coderabbit.a",
+      "score": 69,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "使用 Rust 重写的 Visual Studio Code 编辑器。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "name": "ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 6716,
+      "todayStars": -1104,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "openIssues": 37,
+      "sizeKb": 45367,
+      "createdAt": "2026-12-11T04:21:45Z",
+      "pushedAt": "2026-12-24T02:12:27Z",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 63,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "本地文本转歌曲生成模型，支持多种框架。",
+        "plain": "卖本地音乐生成工具或 AI 音乐创作服务。",
+        "what": "开发基于此模型的本地音乐生成应用或 API。",
+        "who": "音乐制作人、内容创作者、游戏开发者。",
+        "how": "推出 SaaS API 或桌面应用。",
+        "hours": "150",
+        "risk": "版权纠纷或模型幻觉"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "openclaw/openclaw",
+      "owner": "openclaw",
+      "name": "openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "stars": 396687,
+      "todayStars": 52,
+      "language": "TypeScript",
+      "license": "MIT",
+      "openIssues": 9986,
+      "sizeKb": 23774035,
+      "createdAt": "2025-11-24T10:16:47Z",
+      "pushedAt": "2026-12-24T02:53:18Z",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 60,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 1,
+        "可接手度": -8
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个强调数据所有权的个人 AI 助手。",
+        "plain": "卖个人数据管理或 AI 代理订阅。",
+        "what": "开发企业版个人助理或数据管理工具。",
+        "who": "注重隐私的用户或企业数据管理员。",
+        "how": "推出付费订阅或企业数据管理解决方案。",
+        "hours": "300",
+        "risk": "数据安全漏洞或用户采纳率低"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}
