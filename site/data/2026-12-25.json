@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:44:27.731Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "reason": "分数 53 未达 60 线"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "isaac-btw/AmericasLauncher",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 48 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reason": "分数 43 未达 60 线"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "url": "https://github.com/Reukix/Reloc",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "reason": "分数 32 未达 60 线"
+    },
+    {
+      "name": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 17 未达 60 线"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "cloudspannerecosystem/spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "rokartur/rscode",
+      "url": "https://github.com/rokartur/rscode",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "baidu/Unlimited-SVG",
+      "owner": "baidu",
+      "name": "Unlimited-SVG",
+      "url": "https://github.com/baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "stars": 6094,
+      "todayStars": 48,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 35,
+      "sizeKb": 10356,
+      "createdAt": "2026-11-25T03:33:15Z",
+      "pushedAt": "2026-12-16T06:53:11Z",
+      "topics": [],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <a href=\"https://github.com/baidu/Unlimited-SVG\"><img src=\"assets/logo.png\" width=\"34%\" align=\"middle\" alt=\"Baidu | ERNIE\" /></a>\n  &emsp;\n  <a href=\"https://unlimited-svg.github.io/#case-gallery\"><img src=\"assets/unlimited-logo.jpg\" width=\"13%\" align=\"middle\" alt=\"Unlimited SVG\" /></a>\n</p>\n\n<hr>\n\n<h1 align=\"center\">Unlimited SVG Works</h1>\n\n<div align=\"center\">\n<a href=\"https://trendshift.io/repositories/390540?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-390540\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/390540/daily?language=Python\" alt=\"baidu%2FUnlimited-SVG | Trendshift\" width=\"250\" height=\"55\"/></a>\n</div>\n\n<div align=\"center\">\n  <a href=\"https://github.com/baidu/Unlimited-SVG\">\n    <img alt=\"GitHub\" src=\"https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white\" />\n  </a>\n  <a href=\"https://huggingface.co/baidu/Unlimited-SVG\">\n    <img alt=\"Hugging Face\" src=\"https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffc107?color=ffc107&logoColor=white\" />\n  </a>\n <a href=\"https://modelscope.cn/models/baidu/Unlimited-SVG\">\n   <img src=\"https://img.shields.io/badge/ModelScope-Model-624aff?logo=modelscope\" />\n </a>\n</div>\n\n<div align=\"center\">\n  <a href=\"https://Unlimited-SVG.github.io\" target=\"_blank\">\n    <img alt=\"Blog\" src=\"https://img.shields.io/badge/Blog-Unlimited--SVG-5B5BD6?logo=gitbook&logoColor=white\" />\n  </a>\n  <a href=\"https://arxiv.org/abs/2612.24780\">\n    <img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-Technical Report-b31b1b?logo=arxiv&logoColor=white\" />\n  </a>\n  <a href=\"https://x.com/Baidu_Inc\" target=\"_blank\">\n    <img alt=\"Twitter Follow\" src=\"https://img.shields.io/badge/Twitter-Baidu Inc.-white?logo=x&logoColor=white\" />\n  </a>\n</div>\n\n\n\n<h3 align=\"center\">Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything.</h3>\n\n<div align=\"center\">\n\n\n\n\n<img src=\"assets/u",
+      "score": 78,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "不推荐",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "51bodila/quant-trading-math",
+      "owner": "51bodila",
+      "name": "quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 4173,
+      "todayStars": 14,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 9,
+      "sizeKb": 1239,
+      "createdAt": "2026-12-09T22:03:13Z",
+      "pushedAt": "2026-12-10T17:31:23Z",
+      "topics": [
+        "algorithmic-trading",
+        "black-scholes",
+        "python",
+        "quant",
+        "quant-interview",
+        "quantitative-finance"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<div align=\"center\">\n\n<a href=\"https://github.com/51bodila/quant-trading-math\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/banner-dark.png\">\n    <img alt=\"Quant Trading Math: the math behind trading bots. 10 levels, 50 formulas, tested Python for any trading system\" src=\"assets/banner-light.png\" width=\"100%\">\n  </picture>\n</a>\n\n<br/>\n\n[![Tests](https://github.com/51bodila/quant-trading-math/actions/workflows/tests.yml/badge.svg)](https://github.com/51bodila/quant-trading-math/actions/workflows/tests.yml)\n[![Stars](https://img.shields.io/github/stars/51bodila/quant-trading-math?style=flat-square&logo=github&color=2563eb)](https://github.com/51bodila/quant-trading-math/stargazers)\n![Formulas](https://img.shields.io/badge/formulas-50-2563eb?style=flat-square)\n![Functions](https://img.shields.io/badge/python_functions-152-2563eb?style=flat-square&logo=python&logoColor=white)\n![MCP](https://img.shields.io/badge/MCP-150_tools-2563eb?style=flat-square)\n![Tests](https://img.shields.io/badge/tests-226_passing-1a7f37?style=flat-square)\n![Deps](https://img.shields.io/badge/deps-numpy_+_scipy-1F1E1D?style=flat-square)\n[![License](https://img.shields.io/badge/license-MIT-1F1E1D?style=flat-square)](LICENSE)\n\n[![Follow @51bodila](https://img.shields.io/badge/Follow-@51bodila-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/intent/follow?screen_name=51bodila)\n[![Interactive sheet](https://img.shields.io/badge/Interactive_sheet-quant--trading--math.fullist.dev-2563eb?style=for-the-badge)](https://quant-trading-math.fullist.dev)\n\n</div>\n\n---\n\n## ⚡ What is this?\n\n**The core math behind quant trading bots, in one repo.** 10 levels, 50 formulas. For every formula you get:\n\n- 🧠 **What it means**, in one plain sentence\n- 💰 **Where it makes money**, with the arithmetic worked step by step\n- 🎯 **How interviews test it**, with the answer hidden until you click\n- 🐍 **A tested Python function** you can import into any trading system, backte",
+      "score": 71,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "不推荐",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "QwinkleTee/fastsh",
+      "owner": "QwinkleTee",
+      "name": "fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "stars": 2833,
+      "todayStars": 23,
+      "language": "Rust",
+      "license": "MIT",
+      "openIssues": 42,
+      "sizeKb": 7244,
+      "createdAt": "2026-12-06T10:15:16Z",
+      "pushedAt": "2026-12-23T06:18:20Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# fastsh\n\n**Run AI coding agents on Windows at Linux speed — in one standalone `.exe`.**\n\n---\n\n## Why AI Agents Are Slow on Windows\n\nAI coding agents are significantly slower on Windows than on Linux for two direct technical reasons:\n\n1. **Every command starts a new shell process.** Each tool call launches a new PowerShell or Git Bash process from scratch. OS process creation, Windows Defender scanning, and shell startup add **~150 ms+** of delay before any command executes, repeated for every single command.\n2. **Agents keep waiting after a command finishes.** Even when a command completes in milliseconds, if a spawned background process leaves stdout or stderr open, the agent does not receive an EOF signal. It waits until the shell hits its maximum timeout and closes (`25–60 s`).\n\n## How `fastsh` Fixes These Problems\n\nInstead of spawning a new Windows shell for every tool call, your AI agent sends its commands to a single already-running program: **`fastsh`**. Because `fastsh` stays open from the start, per-command shell startup is eliminated completely, and the agent is notified the instant each command finishes with its output ready — eliminating `25–60 s` pipe-hang stalls and seconds of repeated startup delay per task.\n\n- **59 built-in commands provided:** Common developer tools (`rg`, `fd`, `awk`, `jq`, `sed`, `diff`, `outline`, `slice`, `date`, `hostname`, `whoami`, `printenv`, `time`, `fetch`, …) execute directly inside `fastsh` with a live-invalidated **64 MB RAM cache** — zero child processes spawned. For example, `outline --match 'fn run_' src` lists matching Rust function declarations with their paths and line numbers.\n- **Instant command/tool completion:** As soon as a command exits, `fastsh` returns its output to the agent immediately. If an external command leaves background child pipes open, `fastsh` closes those handles after **150 ms** instead of waiting out a `25–60 s` timeout.\n- **Parallel batch execution:** Agents can send **10–15 independent co",
+      "score": 70,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "不推荐",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "anshpay/simbox",
+      "owner": "anshpay",
+      "name": "simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+      "stars": 3775,
+      "todayStars": 11,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 14,
+      "sizeKb": 13417,
+      "createdAt": "2026-12-08T11:49:20Z",
+      "pushedAt": "2026-12-24T21:32:08Z",
+      "topics": [
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<div align=\"center\">\n\n# simbox\n\n**Give your AI coding agent a safe, repeatable way to reproduce bugs, inject HTTP faults, diff SQLite/JSON/plist state, and run iOS, Android, and macOS from one CLI.**\n\n[![CI](https://github.com/anshpay/simbox/actions/workflows/ci.yml/badge.svg)](https://github.com/anshpay/simbox/actions/workflows/ci.yml)\n[![PyPI](https://img.shields.io/pypi/v/simbox?style=flat&color=2952ff)](https://pypi.org/project/simbox/)\n[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-18181b?style=flat)](https://www.python.org/downloads/)\n[![License: MIT](https://img.shields.io/badge/license-MIT-2952ff?style=flat)](https://github.com/anshpay/simbox/blob/main/LICENSE)\n\n</div>\n\n## Give your agent this prompt to set up Simbox\n\nThe install commands below target v0.5.0 once its wheels are available on [PyPI](https://pypi.org/project/simbox/).\n\nUsing **Claude Code, Codex, Cursor, Windsurf, Gemini**, or any MCP-capable coding agent? Paste this prompt and let your agent set up Simbox for you:\n\n```text\nSet up Simbox v0.5.0 on my machine so you can use it to test and verify my code:\n\n1. Check my OS, CPU architecture, libc and its version (on Linux), and whether `uv` and\n   Python 3.12+ are installed.\n2. Install Simbox with `uv tool install simbox==0.5.0` (run `uv tool update-shell`\n   if needed). On Linux x86-64 or ARM64 (glibc 2.17+ or musl 1.1+) and macOS\n   (Apple Silicon or Intel), the wheel includes the Python CLI, native Rust\n   verification engine and MCP server. Other hosts get the Python CLI only.\n3. Check whether `simbox help` lists native commands:\n   - If native commands are available, register Simbox's stdio MCP server\n     (`simbox mcp`) in my agent's MCP config (for Codex, run\n     `codex mcp add simbox -- simbox mcp`), then confirm `simbox_discover` /\n     `tools/list` exposes all 19 tools (`simbox_discover`, `world_snap`,\n     `world_fork`, `fault_arm`, `clock_advance`, `fault_events`, `fault_replay`,\n     `fault_stop`, `simbox_diff`, `simbox_",
+      "score": 68,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "不推荐",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "name": "all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "stars": 8612,
+      "todayStars": 74,
+      "language": "Python",
+      "license": "MIT",
+      "openIssues": 74,
+      "sizeKb": 5754,
+      "createdAt": "2026-12-10T16:25:28Z",
+      "pushedAt": "2026-12-21T07:18:02Z",
+      "topics": [
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "ollama",
+        "privacy",
+        "python",
+        "self-hosted",
+        "uncensored",
+        "uncensored-ai"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <img alt=\"all-uncensored-ai: three pixel-censored logos marked Uncensored above the wordmark. The strongest uncensored AI your computer can run. Local. Free. One command.\" src=\"assets/hero.png\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <b>Your own uncensored AI on your computer or your phone. Free, offline and private: no account, no limits, no refusals.</b><br>\n  One command checks your device, picks the best of hundreds of ranked models (uncensored builds next to the makers' originals), installs and tunes it. On a phone you get the exact file and 4 steps, and every model is on <a href=\"https://0xcodila.com/uncensored-ai/\">0xcodila.com/uncensored-ai</a>.\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/license-MIT-111111?style=flat-square\"></a>\n  <img alt=\"Computers: Windows, macOS, Linux\" src=\"https://img.shields.io/badge/computer-Windows%20%7C%20macOS%20%7C%20Linux-111111?style=flat-square\">\n  <a href=\"PHONE.md\"><img alt=\"Phones: iPhone and Android\" src=\"https://img.shields.io/badge/phone-iPhone%20%7C%20Android-111111?style=flat-square\"></a>\n  <a href=\"https://x.com/0xCodila\"><img alt=\"Follow @0xCodila\" src=\"https://img.shields.io/badge/Follow-%400xCodila-111111?style=flat-square&logo=x&logoColor=white\"></a>\n</p>\n\nCloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local uncensored model yourself means comparing over 100 models and their quants against your VRAM, and then Ollama's 4K default context (on cards under 24 GB) makes long chats forget how they started. uai does the choosing and the setup:\n\n- It reads your GPU, RAM and free disk, then picks the strongest uncensored model that fits, or tells you if the one you chose fits.\n- It installs Ollama and the model, then builds `my-ai` with a context sized to your free memory (8K to 64K).\n- It tests the speed, and `uai test` asks 20 harmless questions that mainstream assistants often r",
+      "score": 66,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "不推荐",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}
