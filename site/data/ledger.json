@@ -92,7 +92,7 @@
     "direction": "通用工具"
   },
   "microsoft/vscode": {
-    "date": "2026-12-19",
+    "date": "2026-12-26",
     "direction": "通用工具"
   },
   "Verlintas/NOIR": {
@@ -412,7 +412,7 @@
     "direction": "通用工具"
   },
   "lymvista/DeskDive": {
-    "date": "2026-12-19",
+    "date": "2026-12-26",
     "direction": "通用工具"
   },
   "azakhary/humanoit": {
@@ -453,6 +453,22 @@
   },
   "cloudspannerecosystem/spannercg": {
     "date": "2026-12-24",
+    "direction": "通用工具"
+  },
+  "SirilLM/siri-llm": {
+    "date": "2026-12-26",
+    "direction": "通用工具"
+  },
+  "yetone/alma": {
+    "date": "2026-12-26",
+    "direction": "通用工具"
+  },
+  "PycKamil/skyfall": {
+    "date": "2026-12-26",
+    "direction": "通用工具"
+  },
+  "NVlabs/nanolize": {
+    "date": "2026-12-26",
     "direction": "通用工具"
   }
 }
