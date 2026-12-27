@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T01:51:13.602Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "reason": "分数 53 未达 60 线"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 48 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reason": "分数 43 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 27 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "cloudspannerecosystem/spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "Nwflower/Reims-Go",
+      "owner": "Nwflower",
+      "name": "Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 5632,
+      "todayStars": 87,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "openIssues": 71,
+      "sizeKb": 10732,
+      "createdAt": "2026-11-28T10:38:22Z",
+      "pushedAt": "2026-12-26T19:57:24Z",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <strong>English</strong> · <a href=\"./README.zh-CN.md\">简体中文</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://reims.dev/en\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"./.github/readme/banner-dark.svg\" />\n      <img src=\"./.github/readme/banner-light.svg\" width=\"440\" alt=\"Reims-Go\" />\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <strong>A macOS virtual machine for Windows. GPU-accelerated, ready out of the box.</strong>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/macOS-Tahoe%2026-3b8cff?style=flat-square&logo=apple&logoColor=white&labelColor=1f2433\" alt=\"macOS Tahoe 26\" />\n  <img src=\"https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-3b8cff?style=flat-square&labelColor=1f2433\" alt=\"Windows 10 | 11 x64\" />\n  <a href=\"https://github.com/Nwflower/Reims-Go/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Nwflower/Reims-Go?style=flat-square&label=release&color=3b8cff&labelColor=1f2433\" alt=\"Latest release\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache--2.0-3b8cff?style=flat-square&labelColor=1f2433\" alt=\"License Apache-2.0\" /></a>\n  <a href=\"https://discord.gg/Tj682rW5rS\"><img src=\"https://img.shields.io/badge/Discord-Join-3b8cff?style=flat-square&logo=discord&logoColor=white&labelColor=1f2433\" alt=\"Discord\" /></a>\n  <a href=\"https://qm.qq.com/q/TBmRJlVbSo\"><img src=\"https://img.shields.io/badge/QQ%20Group-1136042744-3b8cff?style=flat-square&logo=qq&logoColor=white&labelColor=1f2433\" alt=\"QQ Group 1136042744\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/385884?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-385884\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/385884/daily?language=Go\" alt=\"Nwflower%2FReims-Go | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/N",
+      "score": 70,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 16,
+        "中文友好": 8,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个在 Windows 上运行带 GPU 加速的 macOS 虚拟机的工具",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "erkamyaman/sleepytoken",
+      "owner": "erkamyaman",
+      "name": "sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "stars": 2818,
+      "todayStars": null,
+      "language": "Rust",
+      "license": "MIT",
+      "openIssues": 18,
+      "sizeKb": 10338,
+      "createdAt": "2026-12-08T11:07:44Z",
+      "pushedAt": "2026-12-26T16:48:38Z",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "grok",
+        "llm",
+        "overnight",
+        "productivity",
+        "rust",
+        "tokens"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <img src=\"docs/assets/logo.png\" width=\"300\" alt=\"The sleepy token: an orange coin asleep in a nightcap\">\n</p>\n\n<h1 align=\"center\">sleepytoken</h1>\n\n<p align=\"center\"><b>You sleep. Your agents don't.</b><br>\nYour AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/macOS%20·%20Linux%20·%20Windows-native-2563EB\" alt=\"Native binaries for macOS, Linux and Windows\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-555\" alt=\"MIT license\"></a>\n  <a href=\"https://crates.io/crates/sleepytoken\"><img src=\"https://img.shields.io/crates/v/sleepytoken?color=E4703E&label=crates.io\" alt=\"crates.io version\"></a>\n  <a href=\"https://www.npmjs.com/package/sleepytoken\"><img src=\"https://img.shields.io/npm/v/sleepytoken?color=E4703E&label=npm\" alt=\"npm version\"></a>\n  <a href=\"https://github.com/erkamyaman/sleepytoken\"><img src=\"https://img.shields.io/github/stars/erkamyaman/sleepytoken?style=social\" alt=\"GitHub stars\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/403871?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-403871\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/403871/daily?language=Rust\" alt=\"erkamyaman%2Fsleepytoken | Trendshift\" width=\"250\" height=\"55\"/></a>\n</p>\n\n<p align=\"center\"><b><a href=\"#quick-start\">Install</a></b> · <a href=\"https://github.com/erkamyaman/sleepytoken/releases\">Releases</a> · <a href=\"#works-with\">Agents</a> · <a href=\"#where-the-ideas-come-from\">Idea sources</a> · <a href=\"#safety\">Safety</a><br>\nMade in Türkiye 🇹🇷 by <a href=\"https://github.com/erkamyaman\">erKam Yaman</a> · <a href=\"https://github.com/sponsors/erkamyaman\">❤️ Sponsor me</a></p>\n\n<p align=\"center\">\n ",
+      "score": 70,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个自动化工具，在你睡觉时消耗剩余的 AI 代币，将你的笔记中的想法转化为可执行代码",
+        "plain": "睡觉时自动写代码，把你的笔记变成项目",
+        "what": "开发一个 SaaS 平台，连接用户的 AI API 密钥，解析笔记，并自动生成代码",
+        "who": "程序员、产品经理、有想法但没时间写代码的人",
+        "how": "前端 UI + 后端 Rust/Python 服务 + AI 集成",
+        "hours": "200-300 小时",
+        "risk": "API 成本不可控或用户隐私担忧"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "xikhar/pixelcore",
+      "owner": "xikhar",
+      "name": "pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "stars": 3700,
+      "todayStars": 74,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 4,
+      "sizeKb": 19555,
+      "createdAt": "2026-12-04T00:52:37Z",
+      "pushedAt": "2026-12-27T01:39:36Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# pixelcore\n\nAn Agent Skill for making lit, layered, living pixel art: games, films and seamless loops, stills, posters, UI screens and\nanimated characters, for any subject and any frame size. You say what you want, in words or with a photo, a painting, a\nsketch or a screenshot of your own game. Your agent plans it, builds it on a small WebGL2 engine that comes with the skill,\nlooks at it, improves it round by round and hands over a page, a PNG, an MP4 or a GIF.\n\n![A steam train on a viaduct at night in the snow](skills/pixelcore/assets/gallery/made-with-engine/night-train@2x.png)\n<sub>\"A steam train crossing a high stone viaduct at night in a snowstorm, its headlight cutting through the flakes.\"</sub>\n\n| | |\n|---|---|\n| ![A blacksmith at her anvil](skills/pixelcore/assets/gallery/made-with-engine/smith-at-the-anvil@2x.png)<br><sub>\"A blacksmith at work: she hammers a glowing blade, sparks fly, the fire breathes.\"</sub> | ![Camels before a sandstorm](skills/pixelcore/assets/gallery/made-with-engine/desert-caravan@2x.png)<br><sub>\"Camels crossing dunes at noon, heat shimmer, and a wall of sandstorm on the horizon.\"</sub> |\n| ![A pond seen from above](skills/pixelcore/assets/gallery/made-with-engine/pond-from-above@2x.png)<br><sub>\"A little game: you are a frog hopping over lily pads, seen from above, and there are dragonflies to catch.\"</sub> | ![A title card with moths round a lamp](skills/pixelcore/assets/gallery/made-with-engine/title-card@2x.png)<br><sub>\"An animated title card for my game GLASSWING: moths around a lamp.\"</sub> |\n\nEach was made by one agent that had the sentence under it and this skill, in one to two hours. All of them move. What carries each\npicture, and where it falls short: [`references/gallery.md`](skills/pixelcore/references/gallery.md) §4.\n\n## What makes it different\n\n- **Nothing is a sprite sheet.** Every frame is composed from depth planes, surfaces with a shape, a form and a material, and motion.\n- **Light is computed, never painted in.*",
+      "score": 68,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个利用 AI 生成像素艺术游戏、动画和角色的 Agent 技能",
+        "plain": "用 AI 自动生成像素画游戏素材",
+        "what": "将技能封装为可购买的插件或 SaaS 工具",
+        "who": "独立游戏开发者、像素画艺术家",
+        "how": "包装现有的 JS 代码，创建一个用户友好的界面",
+        "hours": "150-200 小时",
+        "risk": "生成内容质量不稳定或版权问题"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "azakhary/humanoit",
+      "owner": "azakhary",
+      "name": "humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "stars": 8070,
+      "todayStars": 230,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 29,
+      "sizeKb": 21760,
+      "createdAt": "2026-12-15T16:09:30Z",
+      "pushedAt": "2026-12-26T11:32:17Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<h1 align=\"center\">Humanoit</h1>\n\n<p align=\"center\">Shape, dress and animate 3D characters in your browser.</p>\n\n[![A character’s eyes follow the cursor in Humanoit’s eye motion editor](docs/images/eye-motion.webp)][demo]\n\n<div align=\"center\">\n\n**[▶ Watch the full demo (1:16)][demo]** · [Open the editor](https://humanoit.dev/)\n\n[![Code license MIT](https://img.shields.io/badge/code-MIT-388160?style=flat-square)](LICENSE)\n[![Editor built with Three.js](https://img.shields.io/badge/editor-Three.js-c47352?style=flat-square)](#your-first-character)\n[![Desktop Chrome and Edge](https://img.shields.io/badge/desktop-Chrome_%C2%B7_Edge-496eaa?style=flat-square)](#run-locally)\n[![Node.js 22.12 or newer](https://img.shields.io/badge/Node.js-22.12%2B-567846?style=flat-square)](#run-locally)\n[![GLB and OBJ export](https://img.shields.io/badge/export-GLB_%C2%B7_OBJ-82609d?style=flat-square)](#save-and-export)\n\n## Support Humanoit\n\n<a href=\"https://github.com/azakhary\"><img src=\"https://avatars.githubusercontent.com/u/2115888?v=4&amp;s=240\" width=\"120\" height=\"120\" alt=\"Avetis Zakharyan\"></a>\n\n**Hi, I’m Avetis. I built Humanoit myself.**\n\nIf it helps you, you can buy me a coffee to help cover server and token costs.<br>\nIt would mean a lot to me!\n\n### [☕ Buy me a coffee](https://humanoit.dev/donate)\n\n[Run locally](#run-locally) · [简体中文](docs/zh-CN.md) · [First character](#your-first-character) · [Editor guide](docs/editor.md) · [Export](#save-and-export) · [Contribute](CONTRIBUTING.md)\n\n</div>\n\n[demo]: https://video.twimg.com/amplify_video/2133211746189922305/vid/avc1/1920x1080/_6E1hlqokYXMovEn.mp4\n\n## Three creative workflows. One browser tab.\n\nThink of the body and face controls in **MetaHuman Creator**, the strand grooming tools in **Ornatrix** and the pattern-based clothing design in **Marvelous Designer**. Humanoit brings these workflows together in one open-source 3D editor.\n\nSculpt a smile. Comb and trim individual locks of hair. Draw a 2D pattern, sew the panels together a",
+      "score": 65,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个在浏览器中用于 3D 角色身体和面部雕刻、发型梳理、服装设计和动画的开源编辑器",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "DEEIX-AI/cpui",
+      "owner": "DEEIX-AI",
+      "name": "cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "stars": 2917,
+      "todayStars": 40,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "openIssues": 16,
+      "sizeKb": 5374,
+      "createdAt": "2026-11-28T09:44:59Z",
+      "pushedAt": "2026-12-26T06:28:02Z",
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ],
+      "isOrg": true,
+      "defaultBranch": "dev",
+      "readmeHead": "",
+      "score": 64,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": -6
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个使用 CPU 渲染的 Rust 桌面应用框架",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}

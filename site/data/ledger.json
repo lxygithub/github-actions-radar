@@ -328,7 +328,7 @@
     "direction": "通用工具"
   },
   "Nwflower/Reims-Go": {
-    "date": "2026-12-20",
+    "date": "2026-12-27",
     "direction": "通用工具"
   },
   "CzzzzzzJ/mdldm-maitian": {
@@ -364,7 +364,7 @@
     "direction": "通用工具"
   },
   "xikhar/pixelcore": {
-    "date": "2026-12-20",
+    "date": "2026-12-27",
     "direction": "通用工具"
   },
   "Avaneesh-Inamdar/Stream-Tube-Desktop": {
@@ -416,7 +416,7 @@
     "direction": "通用工具"
   },
   "azakhary/humanoit": {
-    "date": "2026-12-20",
+    "date": "2026-12-27",
     "direction": "通用工具"
   },
   "clipy-recorder/clipy": {
@@ -469,6 +469,14 @@
   },
   "NVlabs/nanolize": {
     "date": "2026-12-26",
+    "direction": "通用工具"
+  },
+  "erkamyaman/sleepytoken": {
+    "date": "2026-12-27",
+    "direction": "通用工具"
+  },
+  "DEEIX-AI/cpui": {
+    "date": "2026-12-27",
     "direction": "通用工具"
   }
 }
