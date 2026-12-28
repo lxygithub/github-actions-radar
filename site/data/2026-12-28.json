@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T02:20:42.421Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "yzddmr6/onepluspad-2pro-macos",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "521xueweihan/HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "reason": "分数 53 未达 60 线"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 48 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "reason": "分数 37 未达 60 线"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "sfumato-ai/tela",
+      "url": "https://github.com/sfumato-ai/tela",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 27 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "codeWithNitish01/OpenUltron",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "cloudspannerecosystem/spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "context-dot-dev/blood-browser",
+      "owner": "context-dot-dev",
+      "name": "blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 3358,
+      "todayStars": null,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 176,
+      "sizeKb": 12578,
+      "createdAt": "2026-12-25T22:36:33Z",
+      "pushedAt": "2026-12-27T17:25:34Z",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "# [![Blood Browser by Context.dev](docs/assets/banner.png)](https://link.context.dev/blood)\n\n<p align=\"center\">\n  <b>A whole browser in one 26 MB file.</b><br>\n  Built for scraping and automation. Written from scratch in <a href=\"https://blood-lang.org\">Blood</a>. No Chromium inside.\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img alt=\"MIT License\" src=\"https://shieldcn.dev/badge/license-MIT.svg?size=xs&amp;variant=secondary\"></a>\n  <a href=\"#quickstart\"><img alt=\"Linux and macOS\" src=\"https://shieldcn.dev/badge/platform-Linux_%26_macOS.svg?size=xs&amp;variant=secondary\"></a>\n  <a href=\"https://blood-lang.org\"><img alt=\"Written in Blood\" src=\"https://shieldcn.dev/badge/written_in-Blood.svg?size=xs&amp;variant=secondary\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://link.context.dev/linkedingh\"><picture><source media=\"(max-width: 500px)\" srcset=\"https://shieldcn.dev/badge/Follow_us_on_LinkedIn-0A66C2.svg?size=xs&amp;fontSize=9.25&amp;font=roboto&amp;padX=3&amp;iconSize=9&amp;gap=2&amp;logoColor=fff&amp;logo=ri:FaLinkedin\"><img alt=\"Follow us on LinkedIn\" src=\"https://shieldcn.dev/badge/Follow_us_on_LinkedIn-0A66C2.svg?size=xs&amp;logoColor=fff&amp;logo=ri:FaLinkedin\"></picture></a>\n  <a href=\"https://link.context.dev/xgh\"><picture><source media=\"(max-width: 500px)\" srcset=\"https://shieldcn.dev/badge/Follow_us_on_X-000000.svg?size=xs&amp;fontSize=9.25&amp;font=roboto&amp;padX=3&amp;iconSize=9&amp;gap=2&amp;logoColor=fff&amp;logo=x\"><img alt=\"Follow us on X\" src=\"https://shieldcn.dev/badge/Follow_us_on_X-000000.svg?size=xs&amp;logoColor=fff&amp;logo=x\"></picture></a>\n  <a href=\"https://link.context.dev/contextgh\"><picture><source media=\"(max-width: 500px)\" srcset=\"https://shieldcn.dev/badge/Visit_Context.dev-2563EB.svg?size=xs&amp;fontSize=9.25&amp;font=roboto&amp;padX=3&amp;iconSize=9&amp;gap=2&amp;logoColor=fff&amp;logo=data:image/svg%2Bxml;base64%2CPHN2ZyB2aWV3Qm94PSIwIDAgNzcyLjMyIDUzMS4yIj48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yODcuNTYsMEg3NDUuMjZBMjcuMDYsMj",
+      "score": 82,
+      "grade": "A",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个基于 Blood 语言从头编写的无头浏览器，专为爬取和自动化设计。",
+        "plain": "把浏览器内核集成到你的自动化脚本里，不用再维护沉重的 Chromium。",
+        "what": "封装成云服务，提供按次计费的浏览器实例。",
+        "who": "需要自动化测试或数据抓取的开发者。",
+        "how": "部署在云服务器上，用户通过 API 调用。",
+        "hours": "40",
+        "risk": "平台反爬策略升级导致服务失效。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "openai/mcpfs",
+      "owner": "openai",
+      "name": "mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "stars": 4288,
+      "todayStars": 16,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "openIssues": 72,
+      "sizeKb": 121,
+      "createdAt": "2026-12-01T22:52:12Z",
+      "pushedAt": "2026-12-01T22:52:24Z",
+      "topics": [],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "# mcpfs\n\nExpose one or more MCP servers as a read-only filesystem. Mount it locally with Linux FUSE or serve it to a Linux guest over vhost-user virtio-fs. Open resource and skill files with normal Unix tools. Run each mounted tool as a shell command with named options or JSON input.\n\n**mcpfs is a developer demo and is not production ready. Only use it with MCP servers you trust.** Mounting a server processes its catalog immediately, before you open a file or run a tool. A slow or faulty server can delay startup for every server on the same mount.\n\n## Build\n\nFrom the repository root on Linux, build all three binaries with Rust and Cargo. The TLS backend needs a C compiler, `pkg-config`, and OpenSSL development headers.\n\n```sh\ncargo build --workspace --locked --release\n```\n\nThe binaries are `target/release/mcpfs-fusefs` (local mounts), `target/release/mcpfs-virtiofs` (VM backend), and `target/release/mcpfs` (guest helper).\n\n## Examples\n\nTo try mcpfs on a FUSE-capable host, run the single-server demo. It mounts the bundled Python fixture, reads a resource and a skill, invokes a tool, and unmounts on exit.\n\n```sh\n./examples/fuse-single/run.sh\n```\n\n| Adapter | One MCP server | Multiple MCP servers |\n| --- | --- | --- |\n| FUSE | [fuse-single](examples/fuse-single/README.md) | [fuse-multi](examples/fuse-multi/README.md) |\n| QEMU virtio-fs | [qemu-single](examples/qemu-single/README.md) | [qemu-multi](examples/qemu-multi/README.md) |\n\n## Mount with FUSE\n\nRun these commands from the repository root on Linux. For an unprivileged mount, the user needs access to `/dev/fuse` and the FUSE 3 `fusermount3` helper. The mounted tool scripts use Bash.\n\n```bash\nmkdir -p /tmp/openai-docs\ntarget/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs\n```\n\nThe mount runs in the foreground. In another terminal, read the tool's manual, run a search, and unmount it.\n\n```bash\nls /tmp/openai-docs/tools\n/tmp/openai-docs/tools/list_api_endpoints --help\n/tmp/openai-docs/too",
+      "score": 67,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": -6
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个将 MCP 服务器作为只读文件系统暴露的 Rust 工具，允许通过 Unix 工具访问资源。",
+        "plain": "把 AI 工具变成文件系统，方便直接用命令行操作。",
+        "what": "封装成桌面端应用或插件，方便开发者直接调用 AI 能力。",
+        "who": "需要集成 AI 能力的开发者。",
+        "how": "开发桌面客户端或浏览器插件。",
+        "hours": "30",
+        "risk": "技术未成熟，可能存在兼容性问题。"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}

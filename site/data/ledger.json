@@ -424,7 +424,7 @@
     "direction": "通用工具"
   },
   "openai/mcpfs": {
-    "date": "2026-12-21",
+    "date": "2026-12-28",
     "direction": "通用工具"
   },
   "Bndrwe/bob": {
@@ -477,6 +477,10 @@
   },
   "DEEIX-AI/cpui": {
     "date": "2026-12-27",
+    "direction": "通用工具"
+  },
+  "context-dot-dev/blood-browser": {
+    "date": "2026-12-28",
     "direction": "通用工具"
   }
 }
