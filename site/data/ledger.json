@@ -344,7 +344,7 @@
     "direction": "通用工具"
   },
   "HKUDS/Game-Anything": {
-    "date": "2026-12-23",
+    "date": "2026-12-30",
     "direction": "通用工具"
   },
   "google/anneal": {
@@ -380,7 +380,7 @@
     "direction": "通用工具"
   },
   "mxhm11cr/WSM": {
-    "date": "2026-12-15",
+    "date": "2026-12-30",
     "direction": "通用工具"
   },
   "saadkamal/opensky": {
@@ -444,11 +444,11 @@
     "direction": "通用工具"
   },
   "future-agi/omega": {
-    "date": "2026-12-23",
+    "date": "2026-12-30",
     "direction": "通用工具"
   },
   "anthropics/rattle": {
-    "date": "2026-12-23",
+    "date": "2026-12-30",
     "direction": "通用工具"
   },
   "cloudspannerecosystem/spannercg": {
@@ -481,6 +481,22 @@
   },
   "context-dot-dev/blood-browser": {
     "date": "2026-12-28",
+    "direction": "通用工具"
+  },
+  "Rover1218/PixelPerch": {
+    "date": "2026-12-30",
+    "direction": "通用工具"
+  },
+  "Covex-Code/covex-neuron": {
+    "date": "2026-12-30",
+    "direction": "通用工具"
+  },
+  "anomalyco/bloodshot": {
+    "date": "2026-12-30",
+    "direction": "通用工具"
+  },
+  "nexu-io/opentv": {
+    "date": "2026-12-30",
     "direction": "通用工具"
   }
 }

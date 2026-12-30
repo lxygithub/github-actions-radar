@@ -1,0 +1,768 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T02:57:25.954Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "521xueweihan/HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "reason": "分数 49 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 48 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 45 未达 60 线"
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "reason": "分数 45 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "reason": "分数 37 未达 60 线"
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 27 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "cloudspannerecosystem/spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "microsoft/vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "Rover1218/PixelPerch",
+      "owner": "Rover1218",
+      "name": "PixelPerch",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "stars": 2939,
+      "todayStars": null,
+      "language": "Rust",
+      "license": "MIT",
+      "openIssues": 61,
+      "sizeKb": 16885,
+      "createdAt": "2026-12-07T09:36:26Z",
+      "pushedAt": "2026-12-29T20:50:59Z",
+      "topics": [
+        "arm64",
+        "customization",
+        "desktop-app",
+        "direct2d",
+        "dock",
+        "dynamic-island",
+        "notch",
+        "notch-app",
+        "open-source",
+        "productivity",
+        "ricing",
+        "rust",
+        "taskbar",
+        "taskbar-replacement",
+        "windows",
+        "windows-10",
+        "windows-11",
+        "windows-customization"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<div align=\"center\">\n\n<img src=\"package/content/Assets/logo.png\" width=\"88\" alt=\"PixelPerch's logo\">\n\n# PixelPerch\n\n**A Dynamic Island, a glass dock, and its own Start, Search and Alt+Tab for Windows 11 and 10.<br>One 3 MB file, written in Rust.**\n\n[![Latest release](https://img.shields.io/github/v/release/Rover1218/PixelPerch)](https://github.com/Rover1218/PixelPerch/releases/latest)\n[![Stars](https://img.shields.io/github/stars/Rover1218/PixelPerch?style=flat&color=EAB308)](https://github.com/Rover1218/PixelPerch/stargazers)\n[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)\n![Windows 11 and 10, x64 and ARM64](https://img.shields.io/badge/Windows-11%20%7C%2010%20%C2%B7%20x64%20%7C%20ARM64-0078D4)\n[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/HwNubv9J5U)\n[![CodeRabbit reviews](https://img.shields.io/coderabbit/prs/github/Rover1218/PixelPerch?label=CodeRabbit%20reviews&color=FF570A)](https://www.coderabbit.ai)\n\n### [⬇ Download](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726) · [What's new](https://github.com/Rover1218/PixelPerch/releases/latest)\n\n![Start opens from the dock, Search finds an app as it is typed, live windows glide past with Alt+Tab, and the island opens with music and a reminder](docs/pictures/film.webp)\n\n</div>\n\nPixelPerch sits at the top of your screen as a small pill with the time. Point\nat it and it opens: music, search, clipboard history, notes, reminders, quick\nsettings and more. Switch on the rest if you like it, one by one: a glass dock\nin the place of the taskbar, and a Start, a Search and an Alt+Tab of its own.\n\n- **Light.** One file of 3 MB. With the island, the dock, Start, Search and\n  Alt+Tab all on, Task Manager shows about 50 to 70 MB of memory, and next to\n  no processor time while you don't use it.\n- **Private.** No account and no tracki",
+      "score": 74,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个用 Rust 编写的 Windows 桌面美化工具，提供动态岛、玻璃 Dock 和自定义任务栏功能。",
+        "plain": "提供极致的桌面个性化体验，通过付费主题或高级功能变现。",
+        "what": "开发一套付费主题或高级插件（如高级动画、云同步功能）。",
+        "who": "追求极致桌面美化的 Windows 用户，愿意为个性化付费。",
+        "how": "在 GitHub 发布免费版，通过 Gumroad 或官网售卖高级版。",
+        "hours": "40-80 小时",
+        "risk": "Windows 系统更新导致兼容性问题"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "future-agi/omega",
+      "owner": "future-agi",
+      "name": "omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "stars": 7787,
+      "todayStars": 498,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "openIssues": 134,
+      "sizeKb": 288153,
+      "createdAt": "2026-12-10T07:24:56Z",
+      "pushedAt": "2026-12-29T19:38:16Z",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<a id=\"omega\"></a>\n\n<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/omega-hero-dark.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/assets/readme/omega-hero-light.png\">\n  <img alt=\"Omega — Next-generation framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve.\" src=\"docs/assets/readme/omega-hero-light.png\" width=\"100%\">\n</picture>\n\n<br>\n\n[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-34D399?style=flat-square&labelColor=0c0f19)](LICENSE)\n[![Node runtime](https://img.shields.io/badge/node-%3E%3D22.18-4F7BFF?style=flat-square&labelColor=0c0f19&logo=nodedotjs&logoColor=8FB0FF)](docs/public-docs/get-started/installation.md)\n[![TypeScript framework, Python client](https://img.shields.io/badge/TypeScript%20framework-Python%20client-4F7BFF?style=flat-square&labelColor=0c0f19&logo=typescript&logoColor=8FB0FF)](#python)\n[![Docker Ready](https://img.shields.io/badge/docker-compose%20ready-34D399?style=flat-square&labelColor=0c0f19&logo=docker&logoColor=34D399)](docs/public-docs/deploy/docker.md)\n\n<br>\n\n[Docs](https://docs.futureagi.com/docs/omega/) · [Install](#option-a-install-with-npm-recommended) · [Quickstart](#60-second-quickstart) · [Code Examples](#build-in-typescript-multi-agent-teams--ever-running-agents) · [Sealed internal evaluations](#frontier-benchmarks) · [Reproduce](#reproduce-these-results) · [Comparisons](#how-omega-compares-memory--agent-harnesses) · [Architecture](#architecture) · [Why Always Omega](#why-always-omega) · [Cookbook](examples/cookbook/README.md)\n\n</div>\n\n---\n\nMany agent frameworks are built around a single request and response: you prompt, the agent answers, and the process ends. Work that spans hours or days, survives a crash, remembers across sessions, or involves a team of specialists needs more than that. Omega is built for that kind of work; [Why Omega](docs/public-docs/get-started/why-omeg",
+      "score": 67,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": -6
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个用于构建长期运行、自我改进的自主 AI 代理团队的下一代开源框架。",
+        "plain": "为企业级 AI 自动化提供定制化开发服务。",
+        "what": "为特定行业（如客服、数据分析）封装基于该框架的自动化工作流。",
+        "who": "需要自动化处理重复性任务的 B2B 客户。",
+        "how": "提供私有化部署或 API 接口服务。",
+        "hours": "200+ 小时",
+        "risk": "技术门槛过高，难以落地具体业务场景"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "Covex-Code/covex-neuron",
+      "owner": "Covex-Code",
+      "name": "covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+      "stars": 3425,
+      "todayStars": -5,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "openIssues": 18,
+      "sizeKb": 18839,
+      "createdAt": "2026-12-05T14:06:06Z",
+      "pushedAt": "2026-12-29T18:41:15Z",
+      "topics": [
+        "aws-trainium",
+        "llm-inference",
+        "mixture-of-experts",
+        "neuron-sdk",
+        "nki",
+        "pytorch",
+        "vllm"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<div align=\"center\">\n  <br>\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/covex-logo-dark.svg\">\n    <img alt=\"covexcode\" src=\"docs/assets/covex-logo-light.svg\" height=\"58\">\n  </picture>\n  <p>Open-source LLM inference engine for AWS Trainium, built on <a href=\"https://docs.vllm.ai/\">vLLM</a>.</p>\n  <p>\n    <a href=\"#get-started\">Get Started</a> &nbsp;·&nbsp;\n    <a href=\"#benchmarks\">Benchmarks</a> &nbsp;·&nbsp;\n    <a href=\"#architecture\">Architecture</a> &nbsp;·&nbsp;\n    <a href=\"#documentation\">Documentation</a>\n  </p>\n  <br>\n</div>\n\nCovex Neuron optimizes per-user token delivery on AWS Trainium as concurrency increases. Today it serves [Amazon Ergo](contrib/models/ergo/README.md), a 1.1T-parameter mixture-of-experts model with 512K context, on a single `trn2.48xlarge` Trainium2 instance.\n\n## Benchmarks\n\nAmazon Ergo AgentX P90 tokens/sec/user across `C1–C32` (`C8` means eight concurrent users), measured for one hour per concurrency level on one `trn2.48xlarge` (16 Trainium2 chips, `TP=64, DCP=8`, BF16 KV cache, 512K context).\n\n| Release | C1 | C4 | C8 | C16 | C24 | C32 |\n|---|---:|---:|---:|---:|---:|---:|\n| [Dec 5–6, 2026 baseline](benchmarks/results/2026-12-05-ergo-agentx-baseline.md) (`buckets 1, 8, 16, 32`) | 14.0 | 11.5 | 4.34 | 0.97 | 0.57 | 0.46 |\n| [Decode buckets 2, 4](benchmarks/results/2026-12-10-ergo-decode-buckets.md) *(preliminary)* | **19.9** (+42%) | **12.8** (+11%) | — | — | — | — |\n| [Decode interleave (`vLLM 0.32`, opt-in)](benchmarks/results/2026-12-12-ergo-decode-interleave.md) *(preliminary)* | — | — | — | — | **5.38** (6.3× A/B) | — |\n| [D-Stack: DSpark + FP8 Split KV + Offload (`vLLM 0.32`, opt-in)](benchmarks/results/2026-12-20-ergo-dstack-c24.md) *(preliminary)* | — | — | — | — | **6.28** (11.1× base) | — |\n\nPreliminary: `Decode buckets 2, 4` was measured against the Dec 5–6 baseline on a separate `trn2.48xlarge` instance (with 1 profiling error at `C1` and `C4`, pending same-instance A/B validation). `",
+      "score": 66,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "面向 AWS Trainium 硬件优化的高性能 LLM 推理引擎。",
+        "plain": "为云服务商或大模型企业提供 AWS 硬件上的推理加速方案。",
+        "what": "优化特定模型在 Trainium 上的部署效率，或提供配套的监控工具。",
+        "who": "使用 AWS Trainium 的云厂商或大模型公司。",
+        "how": "开源核心引擎，通过企业级支持服务或高级版授权收费。",
+        "hours": "100+ 小时",
+        "risk": "硬件门槛极高，受众极窄"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "mxhm11cr/WSM",
+      "owner": "mxhm11cr",
+      "name": "WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "stars": 8915,
+      "todayStars": 147,
+      "language": "C++",
+      "license": "Apache-2.0",
+      "openIssues": 120,
+      "sizeKb": 39187,
+      "createdAt": "2026-12-02T08:36:55Z",
+      "pushedAt": "2026-12-26T22:10:25Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 65,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 10,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "允许在 Windows 上运行 macOS 应用的兼容层。",
+        "plain": "提供预配置的“Mac 在 Windows 上”虚拟机镜像或一键安装包。",
+        "what": "开发一个傻瓜式的安装向导，自动配置 WSM 环境。",
+        "who": "想体验 Mac 软件但不想折腾的 Windows 用户。",
+        "how": "在 GitHub 或 Gitee 发布安装包，通过赞赏或赞助收费。",
+        "hours": "20-40 小时",
+        "risk": "版权问题或微软/苹果的打击"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "anomalyco/bloodshot",
+      "owner": "anomalyco",
+      "name": "bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "stars": 6933,
+      "todayStars": 857,
+      "language": "C",
+      "license": "MIT",
+      "openIssues": 95,
+      "sizeKb": 40649,
+      "createdAt": "2026-12-25T22:13:37Z",
+      "pushedAt": "2026-12-30T02:55:51Z",
+      "topics": [],
+      "isOrg": true,
+      "defaultBranch": "dev",
+      "readmeHead": "",
+      "score": 65,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 10,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个用 C 语言编写的代码优先电影制作工具。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "nexu-io/opentv",
+      "owner": "nexu-io",
+      "name": "opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "stars": 2879,
+      "todayStars": null,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "openIssues": 79,
+      "sizeKb": 143576,
+      "createdAt": "2026-12-14T16:35:31Z",
+      "pushedAt": "2026-12-30T02:55:30Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dramabox",
+        "dsh",
+        "dsh-plugin",
+        "ffmpeg",
+        "higgsfield-alternative",
+        "libtv-alternative",
+        "local-first",
+        "mcp",
+        "minimax",
+        "motion-comic",
+        "reelshort",
+        "short-drama",
+        "video-generation"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\"><img src=\"docs/assets/readme/opentv-wordmark.svg\" width=\"270\" alt=\"OpenTV\"></p>\n\n<p align=\"center\"><strong>🎬 Open-Source Alternative to Higgsfield &amp; LibTV — 💸 Cut AI Video Cost 10×, 🚀 Ship 1M-View Viral Hits &amp; $100K Dramas</strong></p>\n\n> [!TIP]\n> **☁️ Want to create short dramas & motion comics without installing anything? Try [OpenTV on OpenDesign Cloud](https://open-design.ai/studio/studios/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=opentv_top_en).**\n> Remix 200+ viral drama templates directly in your browser — zero local GPU, Electron setup, or API keys needed. **[Launch Cloud Studio →](https://open-design.ai/studio/studios/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=opentv_top_en)**\n\n<p align=\"center\">\n  <img src=\"docs/assets/readme/opentv-hero.webp\" width=\"100%\" alt=\"OpenTV — Open-Source Alternative to Higgsfield & LibTV. Direct 9:16 short dramas, motion comics, and AI films on an infinite canvas with 22 local AI agents and 1/10-cost multimodal models.\">\n</p>\n\n<p align=\"center\">\n  <a href=\"package.json\"><img src=\"docs/assets/readme/badges/node.svg\" alt=\"Node.js 22.19+\"></a>\n  <a href=\"LICENSE\"><img src=\"docs/assets/readme/badges/license.svg\" alt=\"Apache 2.0 license\"></a>\n  <a href=\"https://github.com/nexu-io/open-design\"><img src=\"docs/assets/readme/badges/built-by-opendesign.svg\" alt=\"Built by OpenDesign\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://go.open-design.ai/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=opentv&amp;utm_content=readme_en\"><img src=\"docs/assets/readme/badges/opendesign-go.svg\" alt=\"OpenDesign Go model subscriptions\" /></a>\n  <a href=\"https://discord.com/invite/M7NnHS9gNa\"><img src=\"docs/assets/readme/badges/discord.svg\" alt=\"Join the OpenTV Discord\" /></a>\n  <a href=\"https://x.com/OpenDesignHQ\"><img src=\"docs/assets/readme/badges/x-opendesignhq.svg\" alt=\"OpenDesign on X (@OpenDesignHQ)\" /></a>\n  <a href=\"https://x.com/",
+      "score": 65,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": -12
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个开源的 AI 短视频制作平台，提供大量可 remix 的模板和代理技能。",
+        "plain": "基于此搭建 SaaS 平台，提供 AI 短剧制作服务或售卖定制模板。",
+        "what": "搭建一个 Web 界面，封装 opentv 的功能，提供更友好的操作体验。",
+        "who": "短视频创作者、MCN 机构。",
+        "how": "租用 GPU 服务器，提供按次付费的在线制作服务。",
+        "hours": "60-100 小时",
+        "risk": "GPU 成本高昂，流量变现难"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "name": "Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 10014,
+      "todayStars": 109,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 27,
+      "sizeKb": 428036,
+      "createdAt": "2026-12-06T05:12:35Z",
+      "pushedAt": "2026-12-29T02:51:49Z",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 63,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个基于 AI 的游戏化学习平台，通过玩游戏来学习知识。",
+        "plain": "针对特定学科（如编程、语言）开发付费教学游戏课程。",
+        "what": "开发一个针对 Python 编程的闯关式教学游戏模块。",
+        "who": "学生、编程初学者。",
+        "how": "开源核心引擎，售卖具体的关卡内容和教学剧本。",
+        "hours": "50-80 小时",
+        "risk": "内容更新维护成本高，用户粘性低"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "anthropics/rattle",
+      "owner": "anthropics",
+      "name": "rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "stars": 34380,
+      "todayStars": 228,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "openIssues": 745,
+      "sizeKb": 151161,
+      "createdAt": "2026-12-17T15:10:54Z",
+      "pushedAt": "2026-12-17T18:59:46Z",
+      "topics": [],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 61,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": -8
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "Anthropic 公司的 Rust 语言项目。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}
