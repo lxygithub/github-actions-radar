@@ -84,7 +84,7 @@
     "direction": "通用工具"
   },
   "openclaw/openclaw": {
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "direction": "通用工具"
   },
   "NousResearch/hermes-agent": {
@@ -384,7 +384,7 @@
     "direction": "通用工具"
   },
   "saadkamal/opensky": {
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "direction": "通用工具"
   },
   "onekb/OpenUU": {
@@ -396,7 +396,7 @@
     "direction": "通用工具"
   },
   "ACE-Music/ACE-Music-V1-Flash": {
-    "date": "2026-12-24",
+    "date": "2026-12-31",
     "direction": "通用工具"
   },
   "QwinkleTee/fastsh": {
@@ -497,6 +497,10 @@
   },
   "nexu-io/opentv": {
     "date": "2026-12-30",
+    "direction": "通用工具"
+  },
+  "Taichu-AI/ZDTaichu5.1-4B": {
+    "date": "2026-12-31",
     "direction": "通用工具"
   }
 }
