@@ -352,11 +352,11 @@
     "direction": "通用工具"
   },
   "51bodila/quant-trading-math": {
-    "date": "2026-12-25",
+    "date": "2027-01-01",
     "direction": "通用工具"
   },
   "51bodila/all-uncensored-ai": {
-    "date": "2026-12-25",
+    "date": "2027-01-01",
     "direction": "通用工具"
   },
   "ybblab/Jiumi": {
@@ -404,7 +404,7 @@
     "direction": "通用工具"
   },
   "anshpay/simbox": {
-    "date": "2026-12-25",
+    "date": "2027-01-01",
     "direction": "通用工具"
   },
   "danielwh2/ply2d": {
@@ -501,6 +501,10 @@
   },
   "Taichu-AI/ZDTaichu5.1-4B": {
     "date": "2026-12-31",
+    "direction": "通用工具"
+  },
+  "constantterm/gln": {
+    "date": "2027-01-01",
     "direction": "通用工具"
   }
 }
