@@ -92,7 +92,7 @@
     "direction": "通用工具"
   },
   "microsoft/vscode": {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "direction": "通用工具"
   },
   "Verlintas/NOIR": {
@@ -400,7 +400,7 @@
     "direction": "通用工具"
   },
   "QwinkleTee/fastsh": {
-    "date": "2026-12-25",
+    "date": "2027-01-02",
     "direction": "通用工具"
   },
   "anshpay/simbox": {
@@ -456,19 +456,19 @@
     "direction": "通用工具"
   },
   "SirilLM/siri-llm": {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "direction": "通用工具"
   },
   "yetone/alma": {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "direction": "通用工具"
   },
   "PycKamil/skyfall": {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "direction": "通用工具"
   },
   "NVlabs/nanolize": {
-    "date": "2026-12-26",
+    "date": "2027-01-02",
     "direction": "通用工具"
   },
   "erkamyaman/sleepytoken": {
@@ -505,6 +505,10 @@
   },
   "constantterm/gln": {
     "date": "2027-01-01",
+    "direction": "通用工具"
+  },
+  "Aditya1404Sal/wasmdroid": {
+    "date": "2027-01-02",
     "direction": "通用工具"
   }
 }

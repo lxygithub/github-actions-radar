@@ -1,0 +1,704 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T02:52:58.393Z",
+  "scanned": 80,
+  "rejected": [
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "url": "https://github.com/practical-tutorials/project-based-learning",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "reason": "纯清单 / 合集型仓库"
+    },
+    {
+      "name": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "reason": "分数 59 未达 60 线"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "reason": "分数 58 未达 60 线"
+    },
+    {
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern",
+      "reason": "分数 57 未达 60 线"
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "reason": "分数 56 未达 60 线"
+    },
+    {
+      "name": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "521xueweihan/HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "reason": "分数 55 未达 60 线"
+    },
+    {
+      "name": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "reason": "分数 54 未达 60 线"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "reason": "分数 52 未达 60 线"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "reason": "分数 52 未达 60 线"
+    },
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "reason": "分数 51 未达 60 线"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "reason": "分数 50 未达 60 线"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "reason": "分数 48 未达 60 线"
+    },
+    {
+      "name": "recompdev/tequila",
+      "url": "https://github.com/recompdev/tequila",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "reason": "分数 47 未达 60 线"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "reason": "分数 46 未达 60 线"
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "reason": "分数 45 未达 60 线"
+    },
+    {
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "reason": "分数 45 未达 60 线"
+    },
+    {
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "reason": "分数 45 未达 60 线"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "reason": "分数 42 未达 60 线"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "reason": "分数 41 未达 60 线"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "reason": "分数 40 未达 60 线"
+    },
+    {
+      "name": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "reason": "分数 39 未达 60 线"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "reason": "分数 38 未达 60 线"
+    },
+    {
+      "name": "jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "reason": "分数 36 未达 60 线"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "reason": "分数 35 未达 60 线"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "reason": "分数 31 未达 60 线"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "reason": "分数 30 未达 60 线"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "reason": "分数 29 未达 60 线"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "reason": "分数 27 未达 60 线"
+    },
+    {
+      "name": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "reason": "分数 22 未达 60 线"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "reason": "分数 20 未达 60 线"
+    },
+    {
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Rover1218/PixelPerch",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Covex-Code/covex-neuron",
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "reason": "名额 / 冷却限制"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "url": "https://github.com/openclaw/openclaw",
+      "reason": "名额 / 冷却限制"
+    }
+  ],
+  "picks": [
+    {
+      "fullName": "SirilLM/siri-llm",
+      "owner": "SirilLM",
+      "name": "siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "stars": 2987,
+      "todayStars": null,
+      "language": "JavaScript",
+      "license": "MIT",
+      "openIssues": 32,
+      "sizeKb": 1279,
+      "createdAt": "2026-12-16T14:01:50Z",
+      "pushedAt": "2026-12-20T03:08:52Z",
+      "topics": [],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <img src=\"icons/siri-llm.png\" width=\"180\" alt=\"Siri 大模型图标\">\n</p>\n\n<h1 align=\"center\">Siri 大模型</h1>\n\n<p align=\"center\">\n  <a href=\"https://t.me/SurgeCommunity\"><img src=\"https://img.shields.io/badge/Surge-%E6%94%AF%E6%8C%81-orange?style=flat-square\" alt=\"Surge\"></a>\n  <a href=\"https://t.me/Loon0x00\"><img src=\"https://img.shields.io/badge/Loon-%E6%94%AF%E6%8C%81-blue?style=flat-square\" alt=\"Loon\"></a>\n  <a href=\"https://t.me/egern_app\"><img src=\"https://img.shields.io/badge/Egern-%E6%94%AF%E6%8C%81-0d9488?style=flat-square\" alt=\"Egern\"></a>\n  <a href=\"https://t.me/QuanXApp\"><img src=\"https://img.shields.io/badge/Quantumult%20X-%E6%94%AF%E6%8C%81-brightgreen?style=flat-square\" alt=\"Quantumult X\"></a>\n  <a href=\"https://t.me/StashFans\"><img src=\"https://img.shields.io/badge/Stash-%E6%94%AF%E6%8C%81-purple?style=flat-square\" alt=\"Stash\"></a>\n  <a href=\"https://t.me/ShadowrocketApp\"><img src=\"https://img.shields.io/badge/Shadowrocket-%E6%94%AF%E6%8C%81-red?style=flat-square\" alt=\"Shadowrocket\"></a>\n</p>\n\n<p align=\"center\"><strong>简体中文</strong> · <a href=\"README.en.md\">English</a></p>\n\n> 作者：baby。当前由 [SirilLM/siri-llm](<https://github.com/SirilLM/siri-llm>) 仓库维护。\n\nSurge、Loon、Quantumult X、Stash、Shadowrocket 通用：把 Siri 的通用问答和画图改成用你自己的大模型，不需要服务器。\n\n写作工具的「撰写」和视觉智能也一并接管，每一项都能单独开关，关掉的原样交给千问。\n支持 Grok、Claude、GPT、Gemini、DeepSeek，以及 OpenAI 兼容和 Claude 格式的中转，还能添加自己的服务商。\nGrok、ChatGPT、Gemini、Claude、DeepSeek，以及 Responses、Claude 格式的中转可以打开联网搜索，回答附来源卡片。\nGemini、ChatGPT 和 Grok 可以基于你发来的照片或刚画的图改图。\n\n## 打开方法\n\n装好并开启 MITM 后，打开 iOS 设置 → 千问 → 反馈与申诉，浏览器会直接打开设置面板。\n模型、密钥、提示词和每一项开关都在里面改，Surge、Loon、Stash 也可以在模块 / 插件 / 覆写参数里填。\n\n## 安装\n\n先开启 MITM 并信任证书，再按你用的工具安装。\n\n### Surge/Egern 模块\n\nhttps://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.sgmodule\n\n### Loon 插件\n\nhttps://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.lpx\n\n### Quantumult X 远程重写\n\nhttps://raw.githubusercontent.com/SirilLM/siri-llm/main/Siri.LLM.quanx.conf\n\n### Stash 覆写\n\nhttps://raw.githubusercontent.com/SirilLM",
+      "score": 96,
+      "grade": "S",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 15,
+        "需求真实": 16,
+        "交付轻重": 10,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个试图将 Siri 的问答和绘图功能替换为自定义大模型的工具。",
+        "plain": "不推荐",
+        "what": "不推荐",
+        "who": "不推荐",
+        "how": "不推荐",
+        "hours": "不推荐",
+        "risk": "不推荐"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "QwinkleTee/fastsh",
+      "owner": "QwinkleTee",
+      "name": "fastsh",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "stars": 2988,
+      "todayStars": null,
+      "language": "Rust",
+      "license": "MIT",
+      "openIssues": 93,
+      "sizeKb": 7244,
+      "createdAt": "2026-12-06T10:15:16Z",
+      "pushedAt": "2026-12-23T06:18:20Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# fastsh\n\n**Run AI coding agents on Windows at Linux speed — in one standalone `.exe`.**\n\n---\n\n## Why AI Agents Are Slow on Windows\n\nAI coding agents are significantly slower on Windows than on Linux for two direct technical reasons:\n\n1. **Every command starts a new shell process.** Each tool call launches a new PowerShell or Git Bash process from scratch. OS process creation, Windows Defender scanning, and shell startup add **~150 ms+** of delay before any command executes, repeated for every single command.\n2. **Agents keep waiting after a command finishes.** Even when a command completes in milliseconds, if a spawned background process leaves stdout or stderr open, the agent does not receive an EOF signal. It waits until the shell hits its maximum timeout and closes (`25–60 s`).\n\n## How `fastsh` Fixes These Problems\n\nInstead of spawning a new Windows shell for every tool call, your AI agent sends its commands to a single already-running program: **`fastsh`**. Because `fastsh` stays open from the start, per-command shell startup is eliminated completely, and the agent is notified the instant each command finishes with its output ready — eliminating `25–60 s` pipe-hang stalls and seconds of repeated startup delay per task.\n\n- **59 built-in commands provided:** Common developer tools (`rg`, `fd`, `awk`, `jq`, `sed`, `diff`, `outline`, `slice`, `date`, `hostname`, `whoami`, `printenv`, `time`, `fetch`, …) execute directly inside `fastsh` with a live-invalidated **64 MB RAM cache** — zero child processes spawned. For example, `outline --match 'fn run_' src` lists matching Rust function declarations with their paths and line numbers.\n- **Instant command/tool completion:** As soon as a command exits, `fastsh` returns its output to the agent immediately. If an external command leaves background child pipes open, `fastsh` closes those handles after **150 ms** instead of waiting out a `25–60 s` timeout.\n- **Parallel batch execution:** Agents can send **10–15 independent co",
+      "score": 74,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 12,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个用 Rust 编写的原生 Windows 命令运行器，旨在加速 AI 编码代理的执行。",
+        "plain": "销售一个能让 Windows 环境下 AI 编码代理运行速度媲美 Linux 的工具。",
+        "what": "优化命令执行层，减少每次启动 Shell 进程的开销。",
+        "who": "在 Windows 上使用 AI 编码代理的开发者。",
+        "how": "作为独立的 .exe 文件出售。",
+        "hours": "50",
+        "risk": "市场竞争激烈或与 Windows 更新不兼容。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "yetone/alma",
+      "owner": "yetone",
+      "name": "alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "stars": 8610,
+      "todayStars": 123,
+      "language": "Go",
+      "license": "MIT",
+      "openIssues": 1387,
+      "sizeKb": 424481,
+      "createdAt": "2026-12-24T12:09:19Z",
+      "pushedAt": "2027-01-02T01:49:31Z",
+      "topics": [],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "# Alma\n\nAlma is an AI agent harness and the GUI client for [herdr](https://herdr.dev)\non macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex\nand pi agent as a chat, tells you which one needs you, and lets you answer from\nyour desk or your phone. One chat can lead the others, a chat can be handed to\nanother agent word for word, and search finds what was said in any of them. It\nalso has its own agent with every major model provider, skills, MCP, a built-in\nbrowser and local memory.\n\n**Download**: installers for macOS, Windows and Linux, the Android APK and the\niPhone beta (TestFlight) are at [alma.now](https://alma.now/#download). You\ndon't need to build anything. The docs are there too.\n\n## Sponsors\n\n<!-- Six seats, in the order they went live. A new sponsor takes the first open one; its cell becomes\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://…\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"website/assets/sponsors/acme-dark.svg\"><img src=\"website/assets/sponsors/acme.svg\" height=\"40\" alt=\"Acme\"></picture></a></td> -->\n<table>\n<tbody><tr>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=alma\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"website/assets/sponsors/modelflare-dark.svg\"><img src=\"website/assets/sponsors/modelflare.svg\" height=\"40\" alt=\"Modelflare\"></picture></a></td>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://apinebula.cc/ref/430ee99488682feb\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"website/assets/sponsors/apinebula-dark.svg\"><img src=\"website/assets/sponsors/apinebula.svg\" height=\"40\" alt=\"APINEBULA\"></picture></a></td>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://alma.now/#become-a-sponsor\"><sub>Your logo</sub></a></td>\n</tr></tbody>\n<tbody><tr>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://alma.now/",
+      "score": 73,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 16,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个跨平台的 AI 代理管理 GUI 客户端，用于聚合和管理多个 AI 编码助手。",
+        "plain": "构建一个统一的多 AI 助手管理面板，提高开发者的协作效率。",
+        "what": "增加统一的聊天界面和跨代理的消息转发功能。",
+        "who": "需要同时管理多个 AI 工具的开发者或团队。",
+        "how": "开发 Pro 版本，提供高级工作流和主题功能。",
+        "hours": "60",
+        "risk": "跨平台维护成本高或功能过于复杂。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "NVlabs/nanolize",
+      "owner": "NVlabs",
+      "name": "nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "stars": 4881,
+      "todayStars": 129,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "openIssues": 32,
+      "sizeKb": 1112939,
+      "createdAt": "2026-12-04T16:03:58Z",
+      "pushedAt": "2026-12-30T15:52:33Z",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "code2video",
+        "codex",
+        "coding-agents",
+        "harness-engineering",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <picture><source\n    media=\"(max-width: 515px), (min-width: 768px) and (max-width: 811px)\" srcset=\"docs/assets/readme/hero/banner-compact-v3.svg\"><source\n    media=\"(max-width: 1119px)\" srcset=\"docs/assets/readme/hero/banner-medium-v3.svg\"><img\n    src=\"docs/assets/readme/hero/banner-v3.svg\" width=\"100%\" align=\"top\"\n    alt=\"nanolize — Code with Agents. Code2Video turns a written brief into a film, from apollo_11.md to apollo_11.mp4. Start nano with nano-skill, or use nanolize to simplify an existing repository.\"></picture><a href=\"https://nvlabs.github.io/nanolize/\"><picture><source\n    media=\"(max-width: 515px), (min-width: 768px) and (max-width: 811px)\" srcset=\"docs/assets/readme/hero/nav/project-small.svg\" width=\"26.041%\"><source\n    media=\"(max-width: 1119px)\" srcset=\"docs/assets/readme/hero/nav/project-medium.svg\" width=\"29.814%\"><img\n    src=\"docs/assets/readme/hero/nav/project.svg\" width=\"18.645%\" align=\"top\" alt=\"Project page\"></picture></a><a href=\"https://nvlabs.github.io/nanolize/doc\"><picture><source\n    media=\"(max-width: 515px), (min-width: 768px) and (max-width: 811px)\" srcset=\"docs/assets/readme/hero/nav/docs-small.svg\" width=\"18.541%\"><source\n    media=\"(max-width: 1119px)\" srcset=\"docs/assets/readme/hero/nav/docs-medium.svg\" width=\"16.944%\"><img\n    src=\"docs/assets/readme/hero/nav/docs.svg\" width=\"9.27%\" align=\"top\" alt=\"Documentation\"></picture></a><a href=\"#quick-start\"><picture><source\n    media=\"(max-width: 515px), (min-width: 768px) and (max-width: 811px)\" srcset=\"docs/assets/readme/hero/nav/start-small.svg\" width=\"30.104%\"><source\n    media=\"(max-width: 1119px)\" srcset=\"docs/assets/readme/hero/nav/start-medium.svg\" width=\"24.537%\"><img\n    src=\"docs/assets/readme/hero/nav/start.svg\" width=\"13.854%\" align=\"top\" alt=\"Quick start\"></picture></a><a href=\"https://arxiv.org/abs/2612.10354\"><picture><source\n    media=\"(max-width: 515px), (min-width: 768px) and (max-width: 811px)\" srcset=\"docs/assets/readme/hero/nav/report-smal",
+      "score": 73,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 2,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个将代码或简报转换为视频内容的代码生成工具。",
+        "plain": "提供将技术文档自动转化为演示视频的服务。",
+        "what": "将代码转视频功能集成到视频制作服务的工作流中。",
+        "who": "需要制作技术演示视频的科技公司。",
+        "how": "交付预渲染的视频或建立 SaaS 平台。",
+        "hours": "40",
+        "risk": "GPU 计算成本过高或视频质量不稳定。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "PycKamil/skyfall",
+      "owner": "PycKamil",
+      "name": "skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "stars": 3475,
+      "todayStars": 32,
+      "language": "Swift",
+      "license": "MIT",
+      "openIssues": 51,
+      "sizeKb": 24800,
+      "createdAt": "2026-12-19T22:45:06Z",
+      "pushedAt": "2027-01-01T10:49:00Z",
+      "topics": [
+        "ai",
+        "apple-silicon",
+        "computer-use",
+        "desktop-automation",
+        "litert-lm",
+        "neural",
+        "neuralengine",
+        "skydive-alternative",
+        "swift",
+        "voice-control"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<p align=\"center\">\n  <img src=\"docs/images/app-icon.png\" alt=\"Skyfall app icon\" width=\"112\">\n</p>\n\n<h1 align=\"center\">Skyfall</h1>\n\n<p align=\"center\">\n  <strong>A local-first computer-use agent for macOS.</strong><br>\n  Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/PycKamil/skyfall/releases/latest\"><strong>Download for macOS</strong></a><br>\n  <sub>Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup</sub><br>\n  <sub>Or install with <a href=\"https://formulae.brew.sh/cask/skyfall\">Homebrew</a>: <code>brew install --cask skyfall</code></sub>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://trendshift.io/repositories/427780\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/427780/daily\" alt=\"PycKamil/skyfall on Trendshift\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/repositories/427780\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/427780/daily?language=Swift\" alt=\"PycKamil/skyfall on Trendshift, Swift\" width=\"250\" height=\"55\"></a>\n  <a href=\"https://trendshift.io/repositories/427780\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/427780/weekly?language=Swift\" alt=\"PycKamil/skyfall on Trendshift, Swift, weekly\" width=\"250\" height=\"55\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/images/ui-demo.gif\" alt=\"A request typed into the Skyfall bar; a card opens above it, shows each step, and asks before creating the Finance folder\" width=\"900\">\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/platform-macOS%2027+-111827?style=flat-square\" alt=\"macOS 27 and later\">\n  <img src=\"https://img.shields.io/badge/language-Swift%206-F05138?style=flat-square&logo=swift&logoColor=white\" alt=\"Swift 6\">\n  <img src=\"https://img.shields.io/badge/inference-on--device-16875b?style=flat-square\" alt=\"On-device inference\">\n  <img src=\"https://img.shields.io/badge/license-MIT%20",
+      "score": 71,
+      "grade": "B",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 16,
+        "中文友好": 0,
+        "需求真实": 16,
+        "交付轻重": 4,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个基于本地运行的 macOS 计算机使用代理，能理解屏幕内容并执行操作。",
+        "plain": "销售一款隐私友好的 Mac 桌面自动化工具。",
+        "what": "将代理封装成带有预置自动化脚本的桌面应用。",
+        "who": "希望自动化 Mac 操作且不愿使用云端服务的用户。",
+        "how": "在 Mac App Store 或官网销售应用。",
+        "hours": "60",
+        "risk": "Apple Silicon 硬件门槛或 App Store 政策限制。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "Aditya1404Sal/wasmdroid",
+      "owner": "Aditya1404Sal",
+      "name": "wasmdroid",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
+      "stars": 2992,
+      "todayStars": null,
+      "language": "Go",
+      "license": "MIT",
+      "openIssues": 3,
+      "sizeKb": 11799,
+      "createdAt": "2026-12-06T06:16:11Z",
+      "pushedAt": "2026-12-31T19:42:43Z",
+      "topics": [
+        "android",
+        "android-emulator",
+        "apk",
+        "arm64",
+        "browser",
+        "jit",
+        "lineageos",
+        "linux-kernel",
+        "unkernel",
+        "wasm",
+        "webassembly",
+        "webgl2"
+      ],
+      "isOrg": false,
+      "defaultBranch": "main",
+      "readmeHead": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/wasmdroid-header-dark.svg\">\n    <img src=\"docs/wasmdroid-header-light.svg\" width=\"549\" alt=\"wasmdroid\">\n  </picture>\n</h1>\n\n<p align=\"center\">Real Android in a browser tab, for your apps and for your AI agent.</p>\n\n<p align=\"center\"><b>English</b> · <a href=\"README.zh-CN.md\">简体中文</a> · <a href=\"README.zh-TW.md\">繁體中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ko.md\">한국어</a></p>\n\n<p align=\"center\">\n  <a href=\"https://wasmdroid.dev\"><img src=\"https://img.shields.io/badge/Try_it_live-wasmdroid.dev-3DDC84?style=for-the-badge&logo=android&logoColor=white\" alt=\"Try it live: wasmdroid.dev\"></a>\n  <a href=\"#how-it-works\"><img src=\"https://img.shields.io/badge/Docs-how_it_works-1f2328?style=for-the-badge&logo=readthedocs&logoColor=white\" alt=\"Docs: how it works\"></a>\n  <a href=\"https://github.com/Aditya1404Sal/wasmdroid/releases\"><img src=\"https://img.shields.io/github/v/release/Aditya1404Sal/wasmdroid?filter=v*&sort=semver&label=Releases&style=for-the-badge&logo=github\" alt=\"Releases\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Aditya1404Sal/wasmdroid/actions/workflows/ci.yml\"><img src=\"https://img.shields.io/github/actions/workflow/status/Aditya1404Sal/wasmdroid/ci.yml?branch=main&label=CI&style=flat-square\" alt=\"CI\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/Aditya1404Sal/wasmdroid?style=flat-square\" alt=\"License\"></a>\n  <a href=\"https://github.com/Aditya1404Sal/wasmdroid/stargazers\"><img src=\"https://img.shields.io/github/stars/Aditya1404Sal/wasmdroid?style=flat-square\" alt=\"Stars\"></a>\n  <a href=\"#features\"><img src=\"https://img.shields.io/badge/Android-15_%7C_16_%7C_17-3DDC84?style=flat-square&logo=android&logoColor=white\" alt=\"Android 15, 16 and 17\"></a>\n  <a href=\"#how-it-works\"><img src=\"https://img.shields.io/badge/runs_on-WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white\" alt=\"Runs on WebAssembly",
+      "score": 64,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 16,
+        "中文友好": 0,
+        "需求真实": 6,
+        "交付轻重": 7,
+        "时效红利": 10,
+        "可接手度": 0
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "一个在浏览器标签页中运行真实 Android 系统内核的 WebAssembly 模拟器。",
+        "plain": "销售一个无需安装、安全且基于浏览器的 Android 模拟器服务。",
+        "what": "搭建 SaaS 平台，托管这个基于 WASM 的 Android 环境。",
+        "who": "需要在浏览器中测试 Android 应用的开发者。",
+        "how": "按使用时长或订阅制收费。",
+        "hours": "90",
+        "risk": "服务器成本过高或浏览器兼容性问题。"
+      },
+      "revisit": false
+    },
+    {
+      "fullName": "microsoft/vscode",
+      "owner": "microsoft",
+      "name": "vscode",
+      "url": "https://github.com/microsoft/vscode",
+      "description": "Visual Studio Code",
+      "stars": 194996,
+      "todayStars": 48,
+      "language": "TypeScript",
+      "license": "MIT",
+      "openIssues": 20657,
+      "sizeKb": 1805029,
+      "createdAt": "2015-09-03T20:23:38Z",
+      "pushedAt": "2027-01-02T01:59:53Z",
+      "topics": [
+        "editor",
+        "electron",
+        "microsoft",
+        "typescript",
+        "visual-studio-code"
+      ],
+      "isOrg": true,
+      "defaultBranch": "main",
+      "readmeHead": "",
+      "score": 60,
+      "grade": "C",
+      "breakdown": {
+        "许可证": 25,
+        "上手成本": 20,
+        "中文友好": 0,
+        "需求真实": 20,
+        "交付轻重": 2,
+        "时效红利": 1,
+        "可接手度": -8
+      },
+      "direction": "通用工具",
+      "landing": {
+        "intro": "微软开发的跨平台代码编辑器，是目前最流行的开发环境之一。",
+        "plain": "基于 VS Code 开发并销售针对特定领域的专业扩展插件。",
+        "what": "开发一个专注于特定编程领域（如 AI 辅助、数据科学）的扩展插件。",
+        "who": "该特定领域的开发者。",
+        "how": "在 VS Code Marketplace 上发布并销售。",
+        "hours": "30",
+        "risk": "插件市场极度拥挤或变现困难。"
+      },
+      "revisit": false
+    }
+  ],
+  "aiUsed": true,
+  "aiModel": "@cf/zai-org/glm-4.7-flash",
+  "aiError": null
+}
